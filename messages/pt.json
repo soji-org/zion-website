@@ -1,0 +1,532 @@
+{
+  "Common": {
+    "language": "Idioma",
+    "streamsHome": "Início da Streams of Joy",
+    "mainNavigation": "Navegação principal",
+    "downloadFree": "Baixar grátis",
+    "back": "Voltar",
+    "backToStreams": "Voltar para Streams of Joy",
+    "returnHome": "Voltar ao início"
+  },
+  "Home": {
+    "nav": {
+      "features": "Recursos",
+      "devotionals": "Devocionais",
+      "prayer": "Oração",
+      "sermons": "Sermões",
+      "study": "Estudo",
+      "gift": "Presentear um devocional",
+      "churchWebsite": "Site da igreja"
+    },
+    "hero": {
+      "eyebrow": "Seu companheiro espiritual completo",
+      "titlePrefix": "O que Deus",
+      "titleAccent": "Não Pode",
+      "titleSuffix": "Fazer Não Existe.",
+      "body": "Devocionais diários, sessões de oração ao vivo, biblioteca de sermões, ferramentas de estudo bíblico e muito mais, tudo em um app lindo.",
+      "live": "NSPPD ao vivo todos os dias às 7h WAT"
+    },
+    "quick": {
+      "daily": {
+        "title": "Devocionais diários",
+        "desc": "Com áudio e traduções"
+      },
+      "streaks": {
+        "title": "Sequências de oração",
+        "desc": "Acompanhe sua constância"
+      },
+      "sermons": {
+        "title": "Biblioteca de sermões",
+        "desc": "Escute offline"
+      },
+      "bible": {
+        "title": "Estudo bíblico",
+        "desc": "Várias versões"
+      }
+    },
+    "ticker": {
+      "users": "2M+ usuários",
+      "countries": "150+ países",
+      "prayers": "500K orações diárias",
+      "rating": "4,9 de avaliação do app",
+      "languages": "Disponível em 6 idiomas",
+      "sermons": "10.000+ sermões"
+    },
+    "features": {
+      "eyebrow": "Tudo o que você precisa",
+      "titlePrefix": "Um app,",
+      "titleAccent": "Crescimento sem fim",
+      "body": "Reunimos todas as ferramentas de que você precisa para sua jornada espiritual em uma experiência lindamente projetada. Sem distrações, só crescimento."
+    },
+    "core": {
+      "daily": {
+        "title": "Devocionais diários",
+        "desc": "Conteúdo novo todos os dias com leituras em áudio, passagens bíblicas, versículos para memorizar e suporte a vários idiomas."
+      },
+      "streaks": {
+        "title": "Sequências de oração",
+        "desc": "Defina metas diárias, acompanhe sua constância com anéis de progresso visuais e nunca quebre sua corrente de fogo."
+      },
+      "sermons": {
+        "title": "Biblioteca de sermões",
+        "desc": "Navegue por série ou playlist com controle de velocidade, visualização em forma de onda e downloads para ouvir offline."
+      },
+      "bible": {
+        "title": "Estudo bíblico",
+        "desc": "Várias versões da Bíblia, busca de versículos, leituras bíblicas integradas e pesquisa global em todos os recursos."
+      },
+      "prayer": {
+        "title": "Gestão de oração",
+        "desc": "Crie listas de oração, defina temporizadores, ative o modo foco com sons ambientes e proteja orações privadas com biometria."
+      },
+      "study": {
+        "title": "Central de autoestudo",
+        "desc": "Suas notas, favoritos e destaques em um só lugar, ligados a devocionais e sermões."
+      },
+      "notifications": {
+        "title": "Notificações inteligentes",
+        "desc": "Nunca perca um devocional ou horário de oração com notificações push personalizáveis e suporte a horário de silêncio."
+      },
+      "events": {
+        "title": "Eventos da igreja",
+        "desc": "Veja os próximos eventos, inscreva-se para participar ou ser voluntário e receba lembretes do que importa."
+      },
+      "language": {
+        "title": "Multi-idioma",
+        "desc": "Experiência completa do app em inglês, italiano, espanhol, alemão, francês e português. Troque de idioma quando quiser."
+      }
+    },
+    "devotionals": {
+      "eyebrow": "Devocionais diários",
+      "titlePrefix": "Comece cada dia",
+      "titleAccent": "Com propósito",
+      "body": "Conteúdo devocional novo todos os dias, com belas imagens de capa, leituras em áudio, passagens bíblicas e versículos para memorizar e levar com você.",
+      "tools": {
+        "audio": "Player de áudio para ouvir sem usar as mãos",
+        "languages": "Disponível em 6 idiomas",
+        "calendar": "Navegação por calendário mensal",
+        "highlight": "Destaque trechos com seletor de cores",
+        "quoteCards": "Crie cartões de citação para compartilhar",
+        "bookmark": "Salve nos favoritos e faça anotações"
+      }
+    },
+    "mock": {
+      "devotionalTitle": "Caminhando em fé",
+      "readTime": "8 min de leitura",
+      "audio": "Áudio",
+      "memoryVerse": "Versículo para memorizar",
+      "sermonTitle": "O poder da fé"
+    },
+    "prayer": {
+      "eyebrow": "Oração e metas",
+      "titlePrefix": "Construa sua",
+      "titleAccent": "Vida de oração",
+      "managementTitle": "Gestão de oração",
+      "managementBody": "Crie e organize listas de oração com ferramentas poderosas feitas para aprofundar sua prática de oração.",
+      "streaksTitle": "Sequências diárias",
+      "streaksBody": "Defina metas devocionais diárias e acompanhe sua constância com visualizações bonitas.",
+      "progress": "Progresso de hoje",
+      "tools": {
+        "private": "Orações privadas com Face ID",
+        "timer": "Temporizador de oração com contagem regressiva",
+        "focus": "Integração com o modo foco",
+        "sounds": "Sons ambientes de fundo",
+        "community": "Orações sugeridas pela comunidade",
+        "reorder": "Arraste para reordenar"
+      }
+    },
+    "live": {
+      "eyebrow": "Orações de fogo NSPPD",
+      "titlePrefix": "Junte-se a milhões",
+      "titleAccent": "Ao vivo todos os dias",
+      "body": "A Sessão Nacional de Oração com o Pastor Jerry Eze. Junte-se a fiéis do mundo todo em todas as manhãs de dia útil para uma oração poderosa.",
+      "stats": {
+        "wat": "WAT diariamente",
+        "liveValue": "Ao vivo",
+        "status": "Detecção de status",
+        "replayValue": "Replay",
+        "replay": "Disponível depois",
+        "timezoneValue": "Fuso horário",
+        "timezone": "Ajustado automaticamente"
+      }
+    },
+    "sermons": {
+      "eyebrow": "Biblioteca de sermões",
+      "titlePrefix": "Milhares de",
+      "titleAccent": "Mensagens",
+      "body": "Navegue por sermões por série ou playlist. Nosso player de áudio poderoso mantém você envolvido com visualização em forma de onda e reprodução em segundo plano contínua.",
+      "pausePreview": "Pausar prévia do sermão",
+      "tools": {
+        "player": "Player de áudio completo com avanço e retrocesso",
+        "speed": "Velocidade de reprodução variável",
+        "waveform": "Visualização da forma de onda do áudio",
+        "download": "Baixe para ouvir offline",
+        "share": "Compartilhe trechos de sermões com amigos",
+        "notes": "Vincule notas a sermões específicos"
+      }
+    },
+    "study": {
+      "eyebrow": "Central de autoestudo",
+      "titlePrefix": "Todo o seu estudo",
+      "titleAccent": "Em um só lugar",
+      "notes": {
+        "title": "Notas",
+        "desc": "Notas com formatação vinculadas a devocionais e sermões. Pesquise, filtre e organize seus pensamentos."
+      },
+      "bookmarks": {
+        "title": "Favoritos",
+        "desc": "Salve seus devocionais e sermões preferidos para acessar rapidamente quando quiser."
+      },
+      "highlights": {
+        "title": "Destaques",
+        "desc": "Trechos destacados por cor das suas leituras, todos em uma visualização pesquisável."
+      }
+    },
+    "more": {
+      "eyebrow": "E muito mais",
+      "title": "Feito para a sua jornada",
+      "events": {
+        "title": "Eventos da igreja",
+        "desc": "Inscreva-se e seja voluntário"
+      },
+      "giving": {
+        "title": "Doações",
+        "desc": "Assinaturas e doação única"
+      },
+      "declarations": {
+        "title": "Declarações",
+        "desc": "Declarações anuais da igreja"
+      },
+      "notifications": {
+        "title": "Notificações",
+        "desc": "Alertas push inteligentes"
+      },
+      "darkMode": {
+        "title": "Modo escuro",
+        "desc": "Suave para os olhos"
+      },
+      "text": {
+        "title": "Configurações de texto",
+        "desc": "Tamanho de fonte ajustável"
+      },
+      "timezones": {
+        "title": "Fusos horários",
+        "desc": "Horários ajustados automaticamente"
+      },
+      "privacy": {
+        "title": "Privacidade",
+        "desc": "Proteção biométrica"
+      }
+    },
+    "stats": {
+      "users": "Usuários ativos",
+      "countries": "Países",
+      "prayers": "Orações diárias",
+      "rating": "Avaliação do app"
+    },
+    "gift": {
+      "eyebrow": "Presentear um devocional",
+      "titlePrefix": "Não apenas cresça,",
+      "titleAccent": "Impacte.",
+      "body": "Patrocine a caminhada diária de alguém com Deus. Presenteie com acesso ao e-devocional completo — conteúdo novo toda manhã, leituras em áudio, passagens bíblicas e versículos para memorizar.",
+      "cta": "Presentear um devocional",
+      "targeted": {
+        "title": "Presentear pessoas específicas",
+        "desc": "Envie diretamente para o e-mail de alguém. A pessoa recebe um link pessoal de resgate e pode ativar o acesso ao devocional direto pela web."
+      },
+      "batch": {
+        "title": "Presentear um grupo",
+        "desc": "Gere um link com código para compartilhar — ideal para igrejas, programas de evangelismo e eventos comunitários."
+      }
+    },
+    "download": {
+      "eyebrow": "Comece agora",
+      "titlePrefix": "Baixe",
+      "titleAccent": "Grátis hoje",
+      "body": "Comece sua jornada espiritual com a Streams of Joy. Disponível para iOS e Android.",
+      "appStore": "Baixar na App Store",
+      "googlePlay": "Disponível no Google Play"
+    },
+    "footer": {
+      "body": "Seu companheiro espiritual completo. Devocionais diários, oração ao vivo, sermões e muito mais.",
+      "features": "Recursos",
+      "allFeatures": "Todos os recursos",
+      "company": "Empresa",
+      "privacy": "Privacidade",
+      "terms": "Termos",
+      "accountDeletion": "Exclusão de conta",
+      "support": "Suporte",
+      "contact": "Contato"
+    }
+  },
+  "Payment": {
+    "cancelledTitle": "Pagamento cancelado",
+    "cancelledBody": "Seu pedido de presente não foi concluído. Você pode iniciar uma nova sessão de presente quando quiser.",
+    "confirming": "Confirmando seu pagamento…",
+    "confirmingBody": "Aguarde um instante — normalmente leva apenas alguns segundos.",
+    "checkFailed": "Falha na confirmação do pagamento",
+    "codesReady": "Os códigos de presente estão prontos para compartilhar.",
+    "emailsSent": "Os e-mails de presente foram enviados.",
+    "batchBody": "Compartilhe o link abaixo com quem vai receber. Cada pessoa faz login, resgata uma vaga e recebe um código único para inserir no app Streams of Joy.",
+    "targetedBody": "Quem for receber vai ter um e-mail pessoal com o link de resgate. A pessoa faz login, recebe o código único e o insere no app Streams of Joy para ativar o acesso ao devocional.",
+    "shareLink": "Compartilhe este link com quem vai receber",
+    "copyBatchLink": "Copiar link do presente",
+    "missingReference": "Referência de pagamento ausente no checkout. Entre em contato com o suporte se houver cobrança.",
+    "verifyFailed": "Não foi possível confirmar o pagamento. Entre em contato com o suporte."
+  },
+  "Legal": {
+    "eyebrow": "Jurídico",
+    "lastUpdated": "Última atualização: 6 de fevereiro de 2025",
+    "privacy": {
+      "title": "Política de Privacidade",
+      "description": "Política de Privacidade do aplicativo móvel e do site da Streams of Joy.",
+      "introTitle": "1. Introdução",
+      "introBody": "Boas-vindas à Streams of Joy. Temos o compromisso de proteger suas informações pessoais e seu direito à privacidade. Esta Política de Privacidade explica como coletamos, usamos, divulgamos e protegemos suas informações quando você usa nosso aplicativo móvel e nosso site.",
+      "collectTitle": "2. Informações que coletamos",
+      "personalTitle": "Informações pessoais que você fornece",
+      "personalBody": "Coletamos informações pessoais que você fornece voluntariamente ao criar uma conta, participar de atividades ou entrar em contato conosco. Isso pode incluir:",
+      "autoTitle": "Informações coletadas automaticamente",
+      "autoBody": "Quando você acessa nossos Serviços, coletamos automaticamente informações do dispositivo, dados de uso e localização geral com base no endereço IP.",
+      "useTitle": "3. Como usamos suas informações",
+      "sharingTitle": "4. Compartilhamento das suas informações",
+      "sharingBody": "Podemos compartilhar informações com prestadores de serviços, para cumprir obrigações legais, em transferências empresariais ou com o seu consentimento. Não vendemos suas informações pessoais.",
+      "rightsTitle": "5. Seus direitos",
+      "rightsBody": "Dependendo da sua localização, você pode ter o direito de acessar, corrigir, excluir ou portar seus dados. Para exercer esses direitos, acesse nossa página de Exclusão de Conta da Streams of Joy ou entre em contato pelo e-mail privacy@streamsofjoy.com.",
+      "securityTitle": "6. Segurança dos dados",
+      "securityBody": "Adotamos medidas de segurança técnicas e organizacionais adequadas para proteger suas informações pessoais. No entanto, nenhum método de transmissão pela Internet é 100% seguro.",
+      "contactTitle": "7. Fale conosco",
+      "readTerms": "Ler os Termos de Serviço"
+    },
+    "terms": {
+      "title": "Termos de Serviço",
+      "description": "Termos de Serviço do aplicativo móvel e do site da Streams of Joy.",
+      "agreementTitle": "1. Aceitação dos Termos",
+      "agreementBody": "Ao acessar ou usar o aplicativo móvel e o site da Streams of Joy, você concorda em se vincular a estes Termos de Serviço. Estes Termos constituem um acordo juridicamente vinculante entre você e a Consonant Technologies Ltd.",
+      "servicesTitle": "2. Descrição dos Serviços",
+      "servicesBody": "A Streams of Joy é uma plataforma espiritual e de comunidade de oração que oferece:",
+      "accountTitle": "3. Cadastro de conta",
+      "accountBody": "Para acessar determinados recursos, pode ser necessário criar uma conta. Você concorda em fornecer informações precisas e é responsável por proteger suas credenciais de acesso. É preciso ter no mínimo 13 anos para usar os Serviços.",
+      "useTitle": "4. Uso aceitável",
+      "useBody": "Você concorda em NÃO usar os Serviços para:",
+      "contentTitle": "5. Conteúdo do usuário",
+      "contentBody": "Você mantém a propriedade do conteúdo que enviar. Ao enviar conteúdo, você nos concede uma licença mundial, não exclusiva e isenta de royalties para usar esse conteúdo em conexão com os Serviços. Ao compartilhar pedidos de oração ou testemunhos, evite incluir informações pessoais sensíveis.",
+      "donationsTitle": "6. Doações",
+      "donationsBody": "As doações são contribuições voluntárias, definitivas e não reembolsáveis, salvo quando exigido por lei. Os pagamentos são processados por processadores terceirizados seguros. Doações recorrentes podem ser canceladas a qualquer momento.",
+      "ipTitle": "7. Propriedade intelectual",
+      "ipBody": "Os Serviços e seu conteúdo pertencem à Consonant Technologies Ltd. e são protegidos por leis de propriedade intelectual. É concedida a você uma licença limitada e não exclusiva para uso pessoal e não comercial.",
+      "disclaimersTitle": "8. Isenções de responsabilidade",
+      "disclaimersBody": "OS SERVIÇOS SÃO FORNECIDOS \"NO ESTADO EM QUE SE ENCONTRAM\", SEM GARANTIAS DE QUALQUER NATUREZA. O conteúdo espiritual tem finalidade exclusivamente inspiracional e não substitui orientação profissional.",
+      "liabilityTitle": "9. Limitação de responsabilidade",
+      "liabilityBody": "Na máxima extensão permitida por lei, não seremos responsáveis por quaisquer danos indiretos, incidentais ou consequenciais decorrentes do uso dos Serviços.",
+      "terminationTitle": "10. Rescisão",
+      "terminationBody": "Reservamo-nos o direito de suspender ou encerrar seu acesso a qualquer momento. Você pode encerrar sua conta entrando em contato conosco ou usando o recurso de exclusão de conta.",
+      "contactTitle": "11. Fale conosco",
+      "readPrivacy": "Ler a Política de Privacidade"
+    }
+  },
+  "Deletion": {
+    "eyebrow": "Página oficial de exclusão de conta",
+    "title": "Excluir sua conta NSPPD",
+    "intro": "Esta página é o formulário oficial de solicitação de exclusão de conta e de dados pessoais do app NSPPD, operado pela Consonant Technologies Ltd.",
+    "googlePlay": "Se você instalou o NSPPD pelo Google Play, use este formulário para solicitar a exclusão da sua conta no app e dos dados pessoais associados.",
+    "formTitle": "Enviar solicitação de exclusão",
+    "formDescription": "Informe o endereço de e-mail vinculado à sua conta NSPPD para que nossa equipe possa verificar e processar a solicitação de exclusão.",
+    "email": "Endereço de e-mail",
+    "validEmail": "É necessário um e-mail válido",
+    "reason": "Motivo",
+    "selectReason": "Selecione um motivo",
+    "reasonRequired": "Selecione um motivo",
+    "reasons": {
+      "noLongerNeeded": "Não preciso mais do serviço",
+      "privacyConcern": "Preocupação com privacidade",
+      "duplicateAccount": "Conta duplicada",
+      "other": "Outro"
+    },
+    "message": "Detalhes adicionais (opcional)",
+    "messagePlaceholder": "Algo que devemos saber?",
+    "consent": "Confirmo que sou o titular da conta NSPPD associada a este endereço de e-mail e solicito a exclusão da minha conta e dos meus dados pessoais.",
+    "consentRequired": "O consentimento é obrigatório",
+    "submit": "Enviar solicitação",
+    "submitting": "Enviando…",
+    "responseTime": "Responderemos em até 30 dias, conforme nossa política.",
+    "received": "Solicitação recebida",
+    "submitted": "Solicitação enviada.",
+    "failed": "Falha no envio",
+    "failedShort": "Falhou",
+    "failedSubmit": "Falha ao enviar",
+    "retention": "As exclusões solicitadas abrangem o perfil da sua conta NSPPD e os dados pessoais associados, exceto registros que devemos manter por motivos legais, de segurança, de prevenção a fraudes ou de conformidade."
+  },
+  "GiftStart": {
+    "loading": "Preparando seu presente…",
+    "unavailable": "Checkout de presente indisponível",
+    "continue": "Continuar",
+    "optional": "(opcional)",
+    "progress": "Progresso do checkout",
+    "purchasingAs": "Presenteando como",
+    "you": "Você",
+    "steps": {
+      "plan": "Escolher plano",
+      "details": "Detalhes do presente",
+      "review": "Revisar e pagar"
+    },
+    "errors": {
+      "start": "Não foi possível iniciar o checkout do presente.",
+      "sendCode": "Não foi possível enviar o código de verificação.",
+      "verifyCode": "Não foi possível verificar este código.",
+      "calculate": "Não foi possível calcular o preço. Confira os dados e tente novamente.",
+      "noRedirect": "O checkout foi criado, mas nenhuma URL de redirecionamento foi retornada.",
+      "checkout": "Não foi possível criar o checkout."
+    },
+    "anonymous": {
+      "eyebrow": "Presentear um devocional",
+      "title": "Dê o presente da fé diária",
+      "body": "Informe seus dados para que possamos verificar sua identidade e mostrar os planos de presente devocional para a sua região.",
+      "name": "Seu nome",
+      "email": "Seu e-mail",
+      "phone": "Seu telefone",
+      "verificationFailed": "Falha na verificação",
+      "sending": "Enviando código…",
+      "send": "Enviar código de verificação",
+      "otp": "Código de verificação",
+      "sentTo": "Enviamos um código de 6 dígitos para {email}.",
+      "pricingCountry": "País de precificação: {country}",
+      "codeNotAccepted": "Código não aceito — tente novamente",
+      "verifying": "Verificando…"
+    },
+    "plan": {
+      "title": "Escolha um plano",
+      "body": "Selecione por quanto tempo você quer presentear o acesso ao devocional. Planos mais longos oferecem o melhor custo-benefício.",
+      "save": "Economize {percent}%",
+      "perGift": "/ presente"
+    },
+    "details": {
+      "title": "Quem você vai abençoar?",
+      "body": "Escolha como seu presente vai chegar a quem vai receber.",
+      "targetedTitle": "Enviar para pessoas específicas",
+      "targetedBody": "Informe os endereços de e-mail. Cada pessoa recebe um link pessoal de resgate direto na caixa de entrada.",
+      "batchTitle": "Criar códigos para grupo",
+      "batchBody": "Gere um link para compartilhar com vários códigos — ideal para igrejas, eventos de evangelismo e comunidades.",
+      "recipients": "Endereços de e-mail dos destinatários",
+      "recipientHelp": "Um por linha ou separados por vírgulas.",
+      "recipientCount": "{count, plural, one {# destinatário} other {# destinatários}}",
+      "quantity": "Número de códigos de presente",
+      "estimated": "≈ {amount} estimado",
+      "prefix": "Prefixo do código",
+      "prefixHelp": "Todos os códigos começarão com este texto.",
+      "note": "Mensagem pessoal do presente",
+      "calculateFailed": "Não foi possível calcular o preço",
+      "calculating": "Calculando…",
+      "reviewOrder": "Revisar pedido"
+    },
+    "review": {
+      "title": "Revise seu presente",
+      "body": "Está tudo certo? Confirme seu pedido e siga para o pagamento seguro.",
+      "plan": "Plano",
+      "perGiftAmount": "{amount} por presente",
+      "delivery": "Entrega",
+      "targetedDelivery": "E-mail pessoal para cada destinatário",
+      "batchDelivery": "Link de código de presente compartilhado",
+      "codeCount": "{count, plural, one {# código} other {# códigos}}{prefix}",
+      "prefix": "prefixo: {prefix}",
+      "note": "Mensagem do presente",
+      "total": "Total",
+      "security": "O pagamento é processado com segurança. Após o pagamento, cada destinatário recebe um link de resgate. A pessoa faz login, recebe o código único e o insere no app Streams of Joy para ativar o acesso ao devocional.",
+      "checkoutFailed": "Falha no checkout",
+      "redirecting": "Redirecionando para o pagamento…",
+      "pay": "Concluir compra do presente"
+    }
+  },
+  "GiftClaim": {
+    "purchaserCredit": "{name} tem um presente para você.",
+    "progress": "Progresso do resgate",
+    "loading": "Carregando seu presente…",
+    "giftAccess": "Acesso de presente",
+    "batchGift": "Presente em lote",
+    "yourGift": "Seu presente",
+    "subscriptionAccess": "Acesso por assinatura",
+    "sharedGift": "Presente compartilhado",
+    "personalGift": "Presente pessoal",
+    "available": "disponível",
+    "totalSeats": "vagas no total",
+    "exhausted": "Todas as vagas deste lote já foram resgatadas.",
+    "steps": {
+      "signIn": "Entrar",
+      "claim": "Obter código",
+      "openApp": "Abrir app"
+    },
+    "errors": {
+      "load": "Não foi possível carregar este presente.",
+      "initAuth": "Não foi possível inicializar o login.",
+      "noCode": "Presente resgatado, mas nenhum código foi retornado. Entre em contato com o suporte.",
+      "claim": "Não foi possível resgatar este presente.",
+      "invalidCredential": "E-mail ou senha incorretos.",
+      "emailInUse": "Já existe uma conta com este e-mail. Faça login.",
+      "popupClosed": "O login foi cancelado.",
+      "firebaseDisabled": "O login com Firebase não está habilitado para este projeto.",
+      "signIn": "Não foi possível fazer login."
+    },
+    "signin": {
+      "title": "Entre para receber seu presente",
+      "targetedBody": "Entre usando o mesmo endereço de e-mail para o qual este presente foi enviado.",
+      "batchBody": "Entre para resgatar sua vaga.",
+      "afterClaim": "Depois de resgatar, você receberá um código para inserir no app NSPPD e liberar seu presente.",
+      "notConfigured": "Login não configurado",
+      "firebaseMissing": "As variáveis de ambiente do Firebase estão ausentes. Entre em contato com o suporte.",
+      "checking": "Verificando o status do login…",
+      "google": "Continuar com o Google",
+      "apple": "Continuar com a Apple",
+      "emailDisclaimer": "O e-mail usado no login ficará vinculado a este código de presente. Use o mesmo e-mail no app para acessar seu presente.",
+      "failed": "Falha no login"
+    },
+    "claim": {
+      "signedInAs": "Conectado como",
+      "defaultUser": "Usuário da Streams of Joy",
+      "switchAccount": "Trocar de conta",
+      "title": "Resgate seu presente",
+      "bodyPrefix": "Toque no botão abaixo para gerar seu código de presente único. Insira esse código no",
+      "appName": "app NSPPD",
+      "bodySuffix": "em Configurações para ativar o acesso ao devocional.",
+      "unavailable": "Resgate indisponível",
+      "noSeats": "Não há vagas restantes para este presente",
+      "getCode": "Obter meu código de presente"
+    },
+    "success": {
+      "title": "Seu presente está pronto!",
+      "bodyPrefix": "Copie seu código único abaixo e insira no app NSPPD em",
+      "menuPath": "Configurações",
+      "codeLabel": "Seu código de presente",
+      "copyCode": "Copiar código de presente",
+      "openApp": "Abrir o app NSPPD"
+    }
+  },
+  "Devotional": {
+    "badge": "Devocional diário",
+    "readMin": "{n} min de leitura",
+    "by": "Pastor Jerry Eze",
+    "memoryVerseLabel": "Versículo para memorizar",
+    "featureDevotionals": "Devocionais diários",
+    "featureAudio": "Devocionais em áudio",
+    "featurePrayer": "Lembretes de oração",
+    "featureOffline": "Acesso offline",
+    "downloadBtn": "Baixar o app",
+    "downloadNote": "Grátis no iOS e Android",
+    "featuresHeading": "Tudo o que mais tem no app",
+    "continueInApp": "Continue lendo este devocional no app.",
+    "notToday": "Você está vendo um devocional anterior.",
+    "todayLink": "Ler o de hoje",
+    "nsppdTitle": "NSPPD — oração ao vivo todos os dias úteis",
+    "nsppdBody": "Junte-se ao Pastor Jerry Eze e a milhões de pessoas na New Season Prayer & Declaration, transmitida ao vivo no app com lembretes para você nunca perder uma manhã.",
+    "featureNsppd": "Oração ao vivo NSPPD",
+    "featureSermons": "Biblioteca de sermões",
+    "featureBible": "Bíblia e traduções",
+    "featurePrayerHub": "Central de oração",
+    "featureNotes": "Notas e destaques",
+    "featureEvents": "Eventos da igreja",
+    "socialProof": "Faça parte de uma comunidade global que cresce diariamente em oração, adoração e na Palavra.",
+    "getOnIos": "Baixar no iPhone",
+    "getOnAndroid": "Baixar no Android",
+    "unavailableTitle": "O devocional de hoje está a caminho",
+    "unavailableForDate": "Nenhum devocional para {date}",
+    "missingDateNote": "Não encontramos o devocional desse dia."
+  }
+}

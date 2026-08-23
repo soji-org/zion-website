@@ -1,4 +1,4 @@
-export const locales = ['en', 'it', 'es', 'de', 'ar', 'ru', 'fr'] as const
+export const locales = ['en', 'it', 'es', 'de', 'fr', 'pt'] as const
 
 export type Locale = (typeof locales)[number]
 
@@ -11,12 +11,12 @@ export const localeNames: Record<Locale, string> = {
   it: 'Italiano',
   es: 'Español',
   de: 'Deutsch',
-  ar: 'العربية',
-  ru: 'Русский',
   fr: 'Français',
+  pt: 'Português',
 }
 
-export const rtlLocales: Locale[] = ['ar']
+/** Empty while every locale is LTR; kept as the seam for re-adding an RTL language. */
+export const rtlLocales: Locale[] = []
 
 export function isLocale(value: string | undefined | null): value is Locale {
   return locales.includes(value as Locale)

@@ -48,7 +48,7 @@
       "countries": "150+ Länder",
       "prayers": "500K tägliche Gebete",
       "rating": "4,9 App-Bewertung",
-      "languages": "In 7 Sprachen verfügbar",
+      "languages": "In 6 Sprachen verfügbar",
       "sermons": "10.000+ Predigten"
     },
     "features": {
@@ -92,7 +92,7 @@
       },
       "language": {
         "title": "Mehrsprachig",
-        "desc": "Vollständige App-Erfahrung auf Englisch, Italienisch, Spanisch, Deutsch, Arabisch, Russisch und Französisch. Sprache jederzeit wechseln."
+        "desc": "Vollständige App-Erfahrung auf Englisch, Italienisch, Spanisch, Deutsch, Französisch und Portugiesisch. Sprache jederzeit wechseln."
       }
     },
     "devotionals": {
@@ -102,7 +102,7 @@
       "body": "Täglich frische Andachtsinhalte mit schönen Titelbildern, Audio-Lesungen, Schriftpassagen und Merkverser zum Mitnehmen.",
       "tools": {
         "audio": "Audio-Player für freihändiges Hören",
-        "languages": "In 7 Sprachen verfügbar",
+        "languages": "In 6 Sprachen verfügbar",
         "calendar": "Monatliche Kalendernavigation",
         "highlight": "Passagen mit Farbauswahl markieren",
         "quoteCards": "Teilbare Zitatkarten erstellen",

@@ -48,7 +48,7 @@
       "countries": "150+ pays",
       "prayers": "500K prières quotidiennes",
       "rating": "4,9 note de l'app",
-      "languages": "Disponible en 7 langues",
+      "languages": "Disponible en 6 langues",
       "sermons": "10 000+ sermons"
     },
     "features": {
@@ -92,7 +92,7 @@
       },
       "language": {
         "title": "Multilingue",
-        "desc": "Expérience complète de l'app en anglais, italien, espagnol, allemand, arabe, russe et français. Changez de langue à tout moment."
+        "desc": "Expérience complète de l'app en anglais, italien, espagnol, allemand, français et portugais. Changez de langue à tout moment."
       }
     },
     "devotionals": {
@@ -102,7 +102,7 @@
       "body": "Du contenu de méditation frais livré quotidiennement avec de belles images de couverture, des lectures audio, des passages des Écritures et des versets à mémoriser.",
       "tools": {
         "audio": "Lecteur audio pour une écoute mains libres",
-        "languages": "Disponible en 7 langues",
+        "languages": "Disponible en 6 langues",
         "calendar": "Navigation dans le calendrier mensuel",
         "highlight": "Surlignez des passages avec le sélecteur de couleurs",
         "quoteCards": "Créez des cartes de citations partageables",

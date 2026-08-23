@@ -5,7 +5,7 @@ import { useRouter } from 'next/navigation'
 import { useLocale, useTranslations } from 'next-intl'
 import { Check, ChevronDown, Globe2 } from 'lucide-react'
 
-import { Locale, localeCookieName, localeNames, locales, resolveLocale } from '@/lib/i18n'
+import { Locale, localeCookieName, localeNames, locales, resolveLocale, rtlLocales } from '@/lib/i18n'
 
 export function LanguageSwitcher({ className = '' }: { className?: string }) {
   const router = useRouter()
@@ -43,7 +43,7 @@ export function LanguageSwitcher({ className = '' }: { className?: string }) {
     setOpen(false)
     document.cookie = `${localeCookieName}=${nextLocale}; path=/; max-age=31536000; SameSite=Lax`
     document.documentElement.lang = nextLocale
-    document.documentElement.dir = nextLocale === 'ar' ? 'rtl' : 'ltr'
+    document.documentElement.dir = rtlLocales.includes(nextLocale) ? 'rtl' : 'ltr'
     startTransition(() => router.refresh())
   }
 
