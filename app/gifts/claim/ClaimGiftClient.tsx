@@ -381,7 +381,7 @@ export function ClaimGiftClient({
 
         {/* ── Gift details panel ─────────────────────────────────── */}
         <aside className="gift-note">
-          <Image width={1774} height={887} src="/home/day/gifting.webp" alt="" priority unoptimized/>
+          <Image width={1774} height={887} src="/home/day/gift-cross.webp" alt="" priority unoptimized/>
           <div className="p-6 md:p-8">
             {previewLoading ? (
               <div className="flex items-center gap-3 text-[#0d2636]/65">

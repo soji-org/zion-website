@@ -298,7 +298,7 @@ export function GiftStartClient({ token }: { token?: string }) {
             <h1>{t('anonymous.title')}</h1>
             <p>{home('gift.body')}</p>
           </div>
-          <Image width={1774} height={887} src="/home/day/gifting.webp" alt="" priority unoptimized/>
+          <Image width={1774} height={887} src="/home/day/gift-cross.webp" alt="" priority unoptimized/>
         </section>
         <section className="gift-form">
           <h2>{anonymousStep === 'details' ? t('anonymous.formTitle') : t('anonymous.otp')}</h2>
