@@ -8,239 +8,152 @@
     "backToStreams": "Torna a Streams of Joy",
     "returnHome": "Torna alla home"
   },
+  "Day": {
+    "morning": {
+      "label": "Mattina",
+      "title": "Preghiamo insieme.",
+      "body": "Qualunque sia la tua chiesa, prega con noi, leggi il devozionale e studia la Bibbia ogni giorno nell’app NSPPD."
+    },
+    "afternoon": {
+      "label": "Pomeriggio",
+      "title": "In viaggio.",
+      "body": "Ascolta un estratto del messaggio del pastore Jerry Eze. Nell’app NSPPD puoi salvare una predica per ascoltarla offline."
+    },
+    "evening": {
+      "label": "Sera",
+      "title": "Con fede.",
+      "body": "«Ho le mie radici e il mio fondamento in Lui. In questa stagione rimarrò saldo»."
+    },
+    "period": "Momento della giornata",
+    "begin": "Prega un minuto",
+    "pause": "Pausa",
+    "resume": "Riprendi",
+    "repeat": "Prega ancora",
+    "waves": "Onde del mare",
+    "close": "Termina",
+    "copy": "Copia dichiarazione",
+    "copied": "Copiato",
+    "verse": "Colossesi 2:7",
+    "download": "Porta NSPPD con te.",
+    "thanks": "Respira lentamente. Ringrazia Dio per una piccola grazia ricevuta oggi.",
+    "ask": "Che cosa hai nel cuore? Dillo a Dio con parole tue.",
+    "trust": "Pensa a qualcuno che ha bisogno di preghiera. Chiedi a Dio di stargli vicino.",
+    "amen": "Amen. Porta questa preghiera con te per il resto della giornata.",
+    "replay": "Guarda le repliche"
+  },
   "Home": {
     "nav": {
-      "features": "Funzioni",
-      "devotionals": "Devozionali",
-      "prayer": "Preghiera",
-      "sermons": "Sermoni",
-      "study": "Studio",
-      "churchWebsite": "Sito della chiesa"
+      "features": "Scopri l’app",
+      "today": "Devozionale di oggi",
+      "gift": "Regala un devozionale",
+      "faq": "FAQ",
+      "download": "Scarica",
+      "church": "Sito della chiesa"
     },
     "hero": {
-      "eyebrow": "Il tuo compagno spirituale completo",
-      "titlePrefix": "Ciò che Dio",
-      "titleAccent": "non può",
-      "titleSuffix": "fare non esiste.",
-      "body": "Devozionali quotidiani, preghiere live, libreria di sermoni, strumenti per lo studio biblico e altro, tutto in una bellissima app.",
-      "live": "NSPPD in diretta ogni giorno alle 7:00 WAT"
+      "dark": "Il tuo altare quotidiano.",
+      "first": "Un momento",
+      "second": "per Dio.",
+      "one": "Una famiglia.",
+      "two": "Un altare.",
+      "body": "Prega in diretta con il pastore Jerry Eze, leggi il devozionale di oggi e porta la Parola con te per tutta la giornata.",
+      "family": "Unisciti alla famiglia NSPPD in preghiera dal lunedì al venerdì. Continua a pregare, ascoltare e studiare dopo la diretta.",
+      "listen": "Ascolta un sermone",
+      "nextPhoto": "Foto successiva",
+      "prevPhoto": "Foto precedente",
+      "explore": "Scopri l’app NSPPD",
+      "schedule": "Lun–ven alle 7:00 WAT",
+      "play": "Ascolta un estratto",
+      "pause": "Metti in pausa",
+      "apple": "Scarica su",
+      "google": "DISPONIBILE SU"
     },
-    "quick": {
-      "daily": {
-        "title": "Devozionali quotidiani",
-        "desc": "Con audio e traduzioni"
-      },
-      "streaks": {
-        "title": "Serie di preghiere",
-        "desc": "Monitora la tua costanza"
-      },
-      "sermons": {
-        "title": "Libreria di sermoni",
-        "desc": "Ascolto offline"
-      },
-      "bible": {
-        "title": "Studio biblico",
-        "desc": "Versioni multiple"
-      }
-    },
-    "ticker": {
-      "users": "2M+ Utenti",
-      "countries": "150+ Paesi",
-      "prayers": "500K Preghiere quotidiane",
-      "rating": "4,9 Valutazione app",
-      "languages": "Disponibile in 6 lingue",
-      "sermons": "10.000+ Sermoni"
-    },
-    "features": {
-      "eyebrow": "Tutto ciò di cui hai bisogno",
-      "titlePrefix": "Un'app,",
-      "titleAccent": "Crescita infinita",
-      "body": "Abbiamo combinato ogni strumento di cui hai bisogno per il tuo percorso spirituale in un'esperienza splendidamente progettata. Niente distrazioni, solo crescita."
-    },
-    "core": {
-      "daily": {
-        "title": "Devozionali quotidiani",
-        "desc": "Contenuti freschi ogni giorno con letture audio, scrittura, versetti da memorizzare e supporto multilingue."
-      },
-      "streaks": {
-        "title": "Serie di preghiere",
-        "desc": "Imposta obiettivi giornalieri, monitora la tua costanza con anelli di progresso visivi e non interrompere mai la tua catena di fuoco."
-      },
-      "sermons": {
-        "title": "Libreria di sermoni",
-        "desc": "Sfoglia per serie o playlist con controllo della velocità, visualizzazione della forma d'onda e download offline."
-      },
-      "bible": {
-        "title": "Studio biblico",
-        "desc": "Versioni multiple della Bibbia, ricerca di versetti, letture delle scritture integrate e ricerca globale tra le risorse."
-      },
-      "prayer": {
-        "title": "Gestione della preghiera",
-        "desc": "Crea liste di preghiera, imposta timer, attiva la modalità focus con suoni ambientali e proteggi le preghiere private con la biometria."
-      },
-      "study": {
-        "title": "Hub di autoapprendimento",
-        "desc": "Le tue note, segnalibri ed evidenziazioni tutte in un posto, collegate ai devozionali e ai sermoni."
-      },
-      "notifications": {
-        "title": "Notifiche intelligenti",
-        "desc": "Non perdere mai un devozionale o un momento di preghiera con notifiche push personalizzabili e supporto per ore silenziose."
-      },
-      "events": {
-        "title": "Eventi della chiesa",
-        "desc": "Sfoglia gli eventi imminenti, registrati per partecipare o fare volontariato e ricevi promemoria per ciò che conta."
-      },
-      "language": {
-        "title": "Multilingue",
-        "desc": "Esperienza completa dell'app in inglese, italiano, spagnolo, tedesco, francese e portoghese. Cambia lingua in qualsiasi momento."
-      }
+    "prev": "Funzione precedente",
+    "next": "Funzione successiva",
+    "watch": "Guarda su YouTube",
+    "live": {
+      "next": "Prossima preghiera in diretta",
+      "label": "NSPPD Live",
+      "title": "Prega in diretta o in replica.",
+      "body": "Dal lunedì al venerdì il pastore Jerry Eze guida New Season Prophetic Prayers and Declarations (NSPPD). Imposta un promemoria nell’app o prega con noi guardando la replica."
     },
     "devotionals": {
-      "eyebrow": "Devozionali quotidiani",
-      "titlePrefix": "Inizia ogni giorno",
-      "titleAccent": "Con uno scopo",
-      "body": "Contenuti devozionali freschi consegnati ogni giorno con belle immagini di copertina, letture audio, passi delle scritture e versetti da memorizzare da portare con te.",
-      "tools": {
-        "audio": "Lettore audio per l'ascolto mani libere",
-        "languages": "Disponibile in 6 lingue",
-        "calendar": "Navigazione del calendario mensile",
-        "highlight": "Evidenzia passi con selettore di colori",
-        "quoteCards": "Crea schede di citazioni condivisibili",
-        "bookmark": "Aggiungi segnalibro e prendi note"
-      }
-    },
-    "mock": {
-      "devotionalTitle": "Camminare nella fede",
-      "readTime": "8 min di lettura",
-      "audio": "Audio",
-      "memoryVerse": "Versetto da memorizzare",
-      "sermonTitle": "Il potere della fede"
+      "label": "Devozionale",
+      "title": "Una parola per questa mattina.",
+      "body": "Leggi il devozionale e il passo biblico del giorno. Evidenzia la frase da ricordare, ascolta l’audio mentre sei in viaggio e torna ai tuoi appunti."
     },
     "prayer": {
-      "eyebrow": "Preghiera e obiettivi",
-      "titlePrefix": "Costruisci la tua",
-      "titleAccent": "Vita di preghiera",
-      "managementTitle": "Gestione della preghiera",
-      "managementBody": "Crea e organizza liste di preghiera con strumenti potenti progettati per approfondire la tua pratica di preghiera.",
-      "streaksTitle": "Serie giornaliere",
-      "streaksBody": "Imposta obiettivi devozionali giornalieri e monitora la tua costanza con belle visualizzazioni.",
-      "progress": "Progresso di oggi",
-      "tools": {
-        "private": "Preghiere private con Face ID",
-        "timer": "Timer di preghiera con conto alla rovescia",
-        "focus": "Integrazione modalità focus",
-        "sounds": "Suoni ambientali di sottofondo",
-        "community": "Preghiere comunitarie suggerite",
-        "reorder": "Trascina per riordinare"
-      }
+      "label": "Preghiere",
+      "title": "Le tue preghiere sempre con te.",
+      "body": "Racconta ad «Aiutami a pregare» cosa ti sta a cuore. Salva le intenzioni con i versetti in un elenco. Quando l’app ti chiede come va, segna la preghiera come esaudita o continua a pregare."
     },
-    "live": {
-      "eyebrow": "Preghiere di fuoco NSPPD",
-      "titlePrefix": "Unisciti a milioni",
-      "titleAccent": "In diretta ogni giorno",
-      "body": "La sessione di preghiera nazionale con il pastore Jerry Eze. Unisciti ai credenti di tutto il mondo ogni mattina feriale per una potente preghiera.",
-      "stats": {
-        "wat": "WAT quotidiano",
-        "liveValue": "In diretta",
-        "status": "Rilevamento stato",
-        "replayValue": "Replay",
-        "replay": "Disponibile dopo",
-        "timezoneValue": "Fuso orario",
-        "timezone": "Adattato automaticamente"
-      }
+    "focus": {
+      "label": "Preghiera",
+      "title": "Qualche minuto da solo con Dio.",
+      "body": "Scegli la durata e il suono di sottofondo. Segui i punti di preghiera di NSPPD di questa mattina uno alla volta e apri i versetti senza perdere il filo."
     },
     "sermons": {
-      "eyebrow": "Libreria di sermoni",
-      "titlePrefix": "Migliaia di",
-      "titleAccent": "Messaggi",
-      "body": "Sfoglia i sermoni per serie o playlist. Il nostro potente lettore audio ti mantiene coinvolto con la visualizzazione della forma d'onda e la riproduzione in background senza interruzioni.",
-      "pausePreview": "Metti in pausa l'anteprima del sermone",
-      "tools": {
-        "player": "Lettore audio completo con cerca e salta",
-        "speed": "Velocità di riproduzione variabile",
-        "waveform": "Visualizzazione della forma d'onda audio",
-        "download": "Scarica per l'ascolto offline",
-        "share": "Condividi clip di sermoni con gli amici",
-        "notes": "Collega note a sermoni specifici"
-      }
+      "label": "Sermoni",
+      "title": "Riascolta le parole che ti hanno toccato.",
+      "body": "Vai a un capitolo, segui la trascrizione o aggiungi una nota nel momento che ti ha toccato. Scarica il sermone o condividi un breve estratto audio."
     },
     "study": {
-      "eyebrow": "Hub di autoapprendimento",
-      "titlePrefix": "Tutto il tuo studio",
-      "titleAccent": "In un posto",
-      "notes": {
-        "title": "Note",
-        "desc": "Note di testo ricco collegate a devozionali e sermoni. Cerca, filtra e organizza i tuoi pensieri."
+      "label": "Studio biblico",
+      "title": "Le tue riflessioni accanto alla Parola.",
+      "body": "Scarica una traduzione della Bibbia per leggerla offline. Evidenzia un versetto, aggiungi una nota o condividilo come immagine. Il download dipende dalla traduzione."
+    },
+    "gift": {
+      "title": "Regala un devozionale per ogni giorno.",
+      "body": "Invia l’accesso via e-mail a una persona cara o condividi un link con tutto il gruppo. Potranno leggere e ascoltare i devozionali nell’app NSPPD."
+    },
+    "faq": {
+      "title": "Domande frequenti",
+      "cost": {
+        "question": "Posso scaricare l’app gratuitamente?",
+        "answer": "Sì, su iOS e Android. Per accedere a tutti i devozionali di Streams of Joy, con archivio e audio, serve un abbonamento personale o ricevuto in regalo."
       },
-      "bookmarks": {
-        "title": "Segnalibri",
-        "desc": "Salva i tuoi devozionali e sermoni preferiti per un accesso rapido in qualsiasi momento."
+      "time": {
+        "question": "E se perdo la diretta?",
+        "answer": "Apri «Oggi» nell’app e scegli «Guarda la replica». Puoi anche impostare un promemoria per la prossima preghiera nel tuo fuso orario."
       },
-      "highlights": {
-        "title": "Evidenziazioni",
-        "desc": "Passi evidenziati con codici colore dalle tue letture, tutti in una vista ricercabile."
+      "language": {
+        "question": "Quali lingue sono disponibili?",
+        "answer": "L’app è disponibile in italiano, inglese, francese, tedesco, portoghese e spagnolo. Le lingue dei singoli messaggi possono variare."
+      },
+      "community": {
+        "question": "Come posso partecipare alla vita di Streams of Joy?",
+        "answer": "In Chiesa cerca una sede di Streams of Joy e le indicazioni per raggiungerla. In Prega segui gli elenchi della chiesa o invia una richiesta."
+      },
+      "welcome": {
+        "question": "Devo far parte di Streams of Joy?",
+        "answer": "No. Streams of Joy riunisce in preghiera cristiani di diverse confessioni. Puoi unirti dalla tua chiesa o esplorare l’app se stai scoprendo la fede."
       }
     },
-    "more": {
-      "eyebrow": "E molto altro ancora",
-      "title": "Costruito per il tuo percorso",
-      "events": {
-        "title": "Eventi della chiesa",
-        "desc": "Registrati e fai volontariato"
-      },
-      "giving": {
-        "title": "Donazioni",
-        "desc": "Abbonamenti e una tantum"
-      },
-      "declarations": {
-        "title": "Dichiarazioni",
-        "desc": "Dichiarazioni annuali della chiesa"
-      },
-      "notifications": {
-        "title": "Notifiche",
-        "desc": "Avvisi push intelligenti"
-      },
-      "darkMode": {
-        "title": "Modalità scura",
-        "desc": "Delicato per gli occhi"
-      },
-      "text": {
-        "title": "Impostazioni testo",
-        "desc": "Dimensione carattere regolabile"
-      },
-      "timezones": {
-        "title": "Fusi orari",
-        "desc": "Orari adattati automaticamente"
-      },
-      "privacy": {
-        "title": "Privacy",
-        "desc": "Protezione biometrica"
-      }
-    },
-    "stats": {
-      "users": "Utenti attivi",
-      "countries": "Paesi",
-      "prayers": "Preghiere quotidiane",
-      "rating": "Valutazione app"
-    },
-    "download": {
-      "eyebrow": "Inizia",
-      "titlePrefix": "Scarica",
-      "titleAccent": "Gratis oggi",
-      "body": "Inizia il tuo percorso spirituale con Streams of Joy. Disponibile su iOS e Android.",
-      "appStore": "Scarica su App Store",
-      "googlePlay": "Disponibile su Google Play"
-    },
+    "closing": "Quello che Dio non può fare non esiste.",
     "footer": {
-      "body": "Il tuo compagno spirituale completo. Devozionali quotidiani, preghiera live, sermoni e altro ancora.",
-      "features": "Funzioni",
-      "allFeatures": "Tutte le funzioni",
-      "company": "Azienda",
       "privacy": "Privacy",
       "terms": "Termini",
       "accountDeletion": "Eliminazione account",
-      "support": "Supporto",
       "contact": "Contatto"
+    },
+    "week": {
+      "heading": "Il messaggio della domenica, le domande del lunedì.",
+      "guide": {
+        "title": "Studia il messaggio",
+        "body": "Dedica qualche minuto al giorno alla predica della domenica. In cinque giorni, leggi il passo, rifletti e prega."
+      },
+      "ask": {
+        "title": "Fai una domanda",
+        "body": "«Come perdono chi mi ha ferito?» Scopri i passi biblici e i brani delle prediche su cui si basa la risposta."
+      },
+      "declare": {
+        "title": "Dillo ad alta voce",
+        "body": "Pronuncia la dichiarazione di oggi. Registrala con la tua voce o crea un biglietto da condividere."
+      },
+      "moments": {
+        "title": "Condividi un momento",
+        "body": "Una frase ti ha fatto pensare a un amico? Inviagli la clip perché possa ascoltare proprio da quel punto."
+      }
     }
   },
   "Payment": {
@@ -363,8 +276,8 @@
     },
     "anonymous": {
       "eyebrow": "Regalo dal sito web",
-      "title": "Inizia un acquisto regalo",
-      "body": "Inserisci i tuoi dati per verificare la tua email prima di mostrare i piani regalo per la tua posizione.",
+      "title": "Regala un devozionale quotidiano.",
+      "body": "Ti invieremo un codice via e-mail per verificare il tuo indirizzo e mostrarti i piani disponibili nel tuo Paese.",
       "name": "Nome",
       "email": "Email",
       "phone": "Telefono",
@@ -375,7 +288,8 @@
       "sentTo": "Abbiamo inviato un codice a {email}.",
       "pricingCountry": "Paese di prezzi: {country}",
       "codeNotAccepted": "Codice non accettato",
-      "verifying": "Verifica in corso…"
+      "verifying": "Verifica in corso…",
+      "formTitle": "I tuoi dati"
     },
     "plan": {
       "title": "Scegli un piano",
@@ -418,6 +332,28 @@
       "checkoutFailed": "Checkout non riuscito",
       "redirecting": "Reindirizzamento…",
       "pay": "Paga ora"
+    },
+    "validation": {
+      "nameRequired": "Inserisci il nome.",
+      "validEmail": "Inserisci un indirizzo e-mail valido.",
+      "validPhone": "Includi il prefisso internazionale.",
+      "recipientsRequired": "Aggiungi almeno un indirizzo e-mail.",
+      "invalidRecipients": "Verifica questi indirizzi: {emails}"
+    },
+    "scope": {
+      "region": "Area del regalo",
+      "local": "Locale",
+      "global": "Globale",
+      "localNote": "Per chi vive in questo Paese: {country}.",
+      "globalNote": "Per i destinatari in tutto il mondo.",
+      "subtotal": "Subtotale",
+      "discount": "Sconto",
+      "validIn": "Valido in {countries}",
+      "started": "Pagamento avviato",
+      "sessionBody": "Puoi continuare il pagamento oppure iniziare un nuovo ordine.",
+      "returnToPayment": "Torna al pagamento",
+      "restart": "Ricomincia",
+      "note": "Un breve messaggio per i destinatari…"
     }
   },
   "GiftClaim": {
@@ -435,7 +371,7 @@
     "exhausted": "Tutti i posti sono stati riscattati per questo gruppo.",
     "steps": {
       "signIn": "Accedi",
-      "claim": "Riscatta",
+      "claim": "Attiva",
       "openApp": "Apri app"
     },
     "errors": {
@@ -453,13 +389,13 @@
       "title": "Accedi per riscattare",
       "targetedBody": "Usa lo stesso indirizzo email a cui è stato inviato questo regalo.",
       "batchBody": "Accedi o crea un account per riscattare un posto.",
-      "afterClaim": "Dopo il riscatto, riceverai un codice da inserire nell'app Streams of Joy.",
+      "afterClaim": "Dopo il riscatto, il regalo viene aggiunto all'account con cui accedi. Non c'è nessun codice da inserire.",
       "notConfigured": "Accesso non configurato",
       "firebaseMissing": "Le variabili di ambiente Firebase sono mancanti. Contatta il supporto.",
       "checking": "Verifica stato di accesso…",
       "google": "Continua con Google",
       "apple": "Continua con Apple",
-      "emailDisclaimer": "L'email usata per accedere sarà collegata a questo codice regalo. Usa la stessa email nell'app per accedere al tuo abbonamento.",
+      "emailDisclaimer": "Questo regalo viene aggiunto all'account con cui accedi. Usa la stessa email nell'app per accedervi.",
       "failed": "Accesso non riuscito"
     },
     "claim": {
@@ -467,12 +403,28 @@
       "defaultUser": "Utente Streams of Joy",
       "switchAccount": "Cambia account",
       "title": "Riscatta il tuo regalo",
-      "bodyPrefix": "Il riscatto genera un codice. Dovrai inserire quel codice nella",
+      "bodyPrefix": "Tocca il pulsante qui sotto per aggiungere questo regalo all'account con cui hai effettuato l'accesso. Poi apri la",
       "appName": "app mobile Streams of Joy",
-      "bodySuffix": "per attivare il tuo abbonamento.",
+      "bodySuffix": "e accedi con la stessa email.",
       "unavailable": "Riscatto non disponibile",
       "noSeats": "Nessun posto rimanente",
-      "getCode": "Ottieni il mio codice regalo"
+      "activate": "Attiva il mio regalo"
+    },
+    "activated": {
+      "title": "Il tuo regalo è attivo",
+      "alreadyTitle": "Questo regalo è già sul tuo account",
+      "until": "Il tuo accesso è valido fino al {date}.",
+      "noDate": "Il tuo accesso è attivo.",
+      "next": "Apri l'app Streams of Joy e accedi con {email} per iniziare a usarlo.",
+      "googlePlay": "Disponibile su Google Play",
+      "appStore": "Scarica su App Store"
+    },
+    "held": {
+      "title": "Il tuo regalo è stato salvato",
+      "body": "Hai già un abbonamento attivo tramite App Store o Google Play e un regalo non può essere aggiunto sopra di esso. Abbiamo conservato questo regalo per {email}.",
+      "next": "Il tuo regalo inizierà automaticamente non appena quell'abbonamento terminerà, e ti avviseremo via email. L'abbonamento è attualmente pagato fino al {date}; finché continua a rinnovarsi, il regalo resta in attesa.",
+      "nextNoDate": "Il tuo regalo inizierà automaticamente non appena quell'abbonamento terminerà, e ti avviseremo via email.",
+      "retry": "Controlla di nuovo"
     },
     "success": {
       "title": "Regalo riscattato!",
@@ -481,6 +433,13 @@
       "codeLabel": "Il tuo codice regalo",
       "copyCode": "Copia codice regalo",
       "openApp": "Apri l'app Streams of Joy"
+    },
+    "guide": {
+      "title": "Come riscattare il regalo",
+      "signIn": "Accedi all’app NSPPD con la stessa e-mail usata per ricevere il regalo.",
+      "settings": "Apri Impostazioni e scegli «Riscatta un regalo».",
+      "redeem": "Incolla il codice e tocca Riscatta.",
+      "close": "Chiudi"
     }
   },
   "Devotional": {
@@ -511,6 +470,11 @@
     "getOnAndroid": "Scarica su Android",
     "unavailableTitle": "La meditazione di oggi sta arrivando",
     "unavailableForDate": "Nessuna meditazione per il {date}",
-    "missingDateNote": "Non abbiamo trovato la meditazione di quel giorno."
+    "missingDateNote": "Non abbiamo trovato la meditazione di quel giorno.",
+    "readOn": "Continua nell’app",
+    "appHeading": "Fai tua la lettura.",
+    "readBenefit": "Apri il passo completo nella tua traduzione della Bibbia.",
+    "listenBenefit": "Ascolta il devozionale mentre vai al lavoro.",
+    "notesBenefit": "Evidenzia una frase e annota cosa significa per te."
   }
 }

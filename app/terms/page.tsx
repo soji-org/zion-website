@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import Image from 'next/image'
+import { InnerPage } from '@/components/home/frame'
 import type { Metadata } from 'next'
 import { useTranslations } from 'next-intl'
 import { createPageMetadata } from '@/lib/seo'
@@ -18,28 +18,7 @@ export default function TermsPage() {
   const t = useTranslations('Legal.terms')
 
   return (
-    <div className="min-h-screen bg-cream">
-      {/* Navigation */}
-      <nav className="sticky top-0 z-50 bg-cream/90 backdrop-blur-xl border-b border-charcoal/10">
-        <div className="max-w-4xl mx-auto px-6 lg:px-8">
-          <div className="flex justify-between items-center h-20">
-            <Link href="/" className="inline-flex min-h-[48px] items-center" aria-label={common('streamsHome')}>
-              <Image
-                src="/streams-of-joy-logo.svg"
-                alt="Streams of Joy"
-                width={48}
-                height={48}
-                className="h-12 w-12"
-              />
-            </Link>
-            <Link href="/" className="text-sm text-charcoal/60 hover:text-ember transition-colors flex items-center gap-2">
-              <i className="fa-solid fa-arrow-left" /> {common('back')}
-            </Link>
-          </div>
-        </div>
-      </nav>
-
-      {/* Content */}
+    <InnerPage variant="legal">
       <main className="max-w-4xl mx-auto px-6 lg:px-8 py-16 lg:py-24">
         <div className="mb-12">
           <p className="text-sm tracking-[0.3em] uppercase text-ember mb-4">{legal('eyebrow')}</p>
@@ -132,12 +111,6 @@ export default function TermsPage() {
           <Link href="/" className="hover:text-ember transition-colors">{common('returnHome')}</Link>
         </div>
       </main>
-
-      <footer className="border-t border-charcoal/10 py-8">
-        <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center text-sm text-charcoal/40">
-          &copy; {new Date().getFullYear()} Consonant Technologies Ltd.
-        </div>
-      </footer>
-    </div>
+    </InnerPage>
   )
 }

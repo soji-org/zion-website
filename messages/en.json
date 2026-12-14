@@ -8,255 +8,152 @@
     "backToStreams": "Back to Streams of Joy",
     "returnHome": "Return Home"
   },
+  "Day": {
+    "morning": {
+      "label": "Morning",
+      "title": "Let’s pray together.",
+      "body": "Whatever church you call home, join us for daily prayer, devotionals and Bible study in the NSPPD app."
+    },
+    "afternoon": {
+      "label": "Afternoon",
+      "title": "On your way.",
+      "body": "Listen to a moment from Pastor Jerry Eze’s message. In the NSPPD app, save a sermon to play offline on your journey home."
+    },
+    "evening": {
+      "label": "Evening",
+      "title": "Speak in faith.",
+      "body": "“I am rooted and built up in Him. This season, I will not be moved.”"
+    },
+    "period": "Time of day",
+    "begin": "Pray for 1 minute",
+    "pause": "Pause",
+    "resume": "Resume",
+    "repeat": "Pray again",
+    "waves": "Ocean sounds",
+    "close": "End prayer",
+    "copy": "Copy declaration",
+    "copied": "Copied",
+    "verse": "Colossians 2:7",
+    "download": "Take NSPPD with you.",
+    "thanks": "Take a slow breath. Thank God for one small mercy you’ve already seen today.",
+    "ask": "What’s on your mind? Bring it to God in your own words.",
+    "trust": "Think of someone who needs prayer. Ask God to meet them where they are.",
+    "amen": "Amen. Carry that prayer into the rest of your day.",
+    "replay": "Watch replays"
+  },
   "Home": {
     "nav": {
-      "features": "Features",
-      "devotionals": "Devotionals",
-      "prayer": "Prayer",
-      "sermons": "Sermons",
-      "study": "Study",
-      "gift": "Gift a Devotional",
-      "churchWebsite": "Church Website"
+      "features": "Explore the app",
+      "today": "Today’s devotional",
+      "gift": "Gift a devotional",
+      "faq": "FAQs",
+      "download": "Get the app",
+      "church": "Church Website"
     },
     "hero": {
-      "eyebrow": "Your Complete Spiritual Companion",
-      "titlePrefix": "What God",
-      "titleAccent": "Cannot",
-      "titleSuffix": "Do Does Not Exist.",
-      "body": "Daily devotionals, live prayer sessions, sermon library, Bible study tools, and more, all in one beautiful app.",
-      "live": "NSPPD Live Daily at 7AM WAT"
+      "dark": "Your daily altar.",
+      "first": "Make time",
+      "second": "for God.",
+      "one": "One family.",
+      "two": "One altar.",
+      "body": "Pray live with Pastor Jerry Eze, read today’s devotional and take the Word with you throughout the day.",
+      "family": "Join the NSPPD family in prayer every weekday. Keep praying, listening and studying long after the stream ends.",
+      "listen": "Listen to a sermon",
+      "nextPhoto": "Next photo",
+      "prevPhoto": "Previous photo",
+      "explore": "Explore the NSPPD app",
+      "schedule": "Weekdays at 7 AM WAT",
+      "play": "Play sermon clip",
+      "pause": "Pause sermon clip",
+      "apple": "Download on the",
+      "google": "GET IT ON"
     },
-    "quick": {
-      "daily": {
-        "title": "Daily Devotionals",
-        "desc": "With audio & translations"
-      },
-      "streaks": {
-        "title": "Prayer Streaks",
-        "desc": "Track your consistency"
-      },
-      "sermons": {
-        "title": "Sermon Library",
-        "desc": "Offline listening"
-      },
-      "bible": {
-        "title": "Bible Study",
-        "desc": "Multiple versions"
-      }
-    },
-    "ticker": {
-      "users": "2M+ Users",
-      "countries": "150+ Countries",
-      "prayers": "500K Daily Prayers",
-      "rating": "4.9 App Rating",
-      "languages": "Available In 6 Languages",
-      "sermons": "10,000+ Sermons"
-    },
-    "features": {
-      "eyebrow": "Everything You Need",
-      "titlePrefix": "One App,",
-      "titleAccent": "Endless Growth",
-      "body": "We've combined every tool you need for your spiritual journey into one beautifully designed experience. No distractions, just growth."
-    },
-    "core": {
-      "daily": {
-        "title": "Daily Devotionals",
-        "desc": "Fresh content daily with audio readings, scripture, memory verses, and multi-language support."
-      },
-      "streaks": {
-        "title": "Prayer Streaks",
-        "desc": "Set daily goals, track your consistency with visual progress rings, and never break your chain of fire."
-      },
-      "sermons": {
-        "title": "Sermon Library",
-        "desc": "Browse by series or playlist with speed control, waveform visualization, and offline downloads."
-      },
-      "bible": {
-        "title": "Bible Study",
-        "desc": "Multiple Bible versions, verse lookup, integrated scripture readings, and global search across resources."
-      },
-      "prayer": {
-        "title": "Prayer Management",
-        "desc": "Create prayer lists, set timers, enable focus mode with ambient sounds, and protect private prayers with biometrics."
-      },
-      "study": {
-        "title": "Self-Study Hub",
-        "desc": "Your notes, bookmarks, and highlights all in one place, linked to devotionals and sermons."
-      },
-      "notifications": {
-        "title": "Smart Notifications",
-        "desc": "Never miss a devotional or prayer time with customizable push notifications and quiet hours support."
-      },
-      "events": {
-        "title": "Church Events",
-        "desc": "Browse upcoming events, register to attend or volunteer, and get reminders for what matters."
-      },
-      "language": {
-        "title": "Multi-Language",
-        "desc": "Full app experience in English, Italian, Spanish, German, French, and Portuguese. Switch languages anytime."
-      }
+    "prev": "Previous feature",
+    "next": "Next feature",
+    "watch": "Watch on YouTube",
+    "live": {
+      "next": "Next live prayer",
+      "label": "NSPPD Live",
+      "title": "Pray live or catch the replay.",
+      "body": "Every weekday, Pastor Jerry Eze leads New Season Prophetic Prayers and Declarations (NSPPD). Set a reminder in the app or pray along with the replay when you’re ready."
     },
     "devotionals": {
-      "eyebrow": "Daily Devotionals",
-      "titlePrefix": "Start Each Day",
-      "titleAccent": "With Purpose",
-      "body": "Fresh devotional content delivered daily with beautiful cover images, audio readings, scripture passages, and memory verses to carry with you.",
-      "tools": {
-        "audio": "Audio player for hands-free listening",
-        "languages": "Available in 6 languages",
-        "calendar": "Monthly calendar navigation",
-        "highlight": "Highlight passages with color picker",
-        "quoteCards": "Create shareable quote cards",
-        "bookmark": "Bookmark and take notes"
-      }
-    },
-    "mock": {
-      "devotionalTitle": "Walking in Faith",
-      "readTime": "8 min read",
-      "audio": "Audio",
-      "memoryVerse": "Memory Verse",
-      "sermonTitle": "The Power of Faith"
+      "label": "Daily Devotional",
+      "title": "A word for this morning.",
+      "body": "Read today’s word, open the Scripture it comes from and highlight the line you want to remember. Listen on the way to work, then come back to your notes."
     },
     "prayer": {
-      "eyebrow": "Prayer & Goals",
-      "titlePrefix": "Build Your",
-      "titleAccent": "Prayer Life",
-      "managementTitle": "Prayer Management",
-      "managementBody": "Create and organize prayer lists with powerful tools designed to deepen your prayer practice.",
-      "streaksTitle": "Daily Streaks",
-      "streaksBody": "Set daily devotional goals and track your consistency with beautiful visualizations.",
-      "progress": "Today's Progress",
-      "tools": {
-        "private": "Private prayers with Face ID",
-        "timer": "Prayer timer with countdown",
-        "focus": "Focus mode integration",
-        "sounds": "Ambient background sounds",
-        "community": "Suggested community prayers",
-        "reorder": "Drag to reorder"
-      }
+      "label": "Prayer Hub",
+      "title": "Bring your prayer list with you.",
+      "body": "Tell Help Me Pray what’s on your mind and get prayer points with Scripture. Save them to a list. When the app checks in, mark a prayer answered or keep praying."
     },
-    "live": {
-      "eyebrow": "NSPPD Fire Prayers",
-      "titlePrefix": "Join Millions",
-      "titleAccent": "Live Daily",
-      "body": "The National Prayer Session with Pastor Jerry Eze. Join believers worldwide every weekday morning for powerful prayer.",
-      "stats": {
-        "wat": "WAT Daily",
-        "liveValue": "Live",
-        "status": "Status Detection",
-        "replayValue": "Replay",
-        "replay": "Available After",
-        "timezoneValue": "Timezone",
-        "timezone": "Auto-Adjusted"
-      }
+    "focus": {
+      "label": "Prayer Mode",
+      "title": "A few minutes alone with God.",
+      "body": "Choose a length of time, put on a background sound and pray through this morning’s NSPPD points one at a time. Open the verse behind each point without losing your place."
     },
     "sermons": {
-      "eyebrow": "Sermon Library",
-      "titlePrefix": "Thousands Of",
-      "titleAccent": "Messages",
-      "body": "Browse sermons by series or playlist. Our powerful audio player keeps you engaged with waveform visualization and seamless background playback.",
-      "pausePreview": "Pause sermon preview",
-      "tools": {
-        "player": "Full audio player with seek and skip",
-        "speed": "Variable playback speed",
-        "waveform": "Audio waveform visualization",
-        "download": "Download for offline listening",
-        "share": "Share sermon clips with friends",
-        "notes": "Link notes to specific sermons"
-      }
+      "label": "Sermons",
+      "title": "Go back to the part that spoke to you.",
+      "body": "Jump to a chapter, follow the transcript or make a note at the exact moment a line speaks to you. Save the sermon offline or turn a few sentences into a clip."
     },
     "study": {
-      "eyebrow": "Self-Study Hub",
-      "titlePrefix": "All Your Study",
-      "titleAccent": "In One Place",
-      "notes": {
-        "title": "Notes",
-        "desc": "Rich text notes linked to devotionals and sermons. Search, filter, and organize your thoughts."
-      },
-      "bookmarks": {
-        "title": "Bookmarks",
-        "desc": "Save your favorite devotionals and sermons for quick access anytime."
-      },
-      "highlights": {
-        "title": "Highlights",
-        "desc": "Color-coded highlighted passages from your readings, all in one searchable view."
-      }
-    },
-    "more": {
-      "eyebrow": "And So Much More",
-      "title": "Built For Your Journey",
-      "events": {
-        "title": "Church Events",
-        "desc": "Register & volunteer"
-      },
-      "giving": {
-        "title": "Giving",
-        "desc": "Subscriptions & one-time"
-      },
-      "declarations": {
-        "title": "Declarations",
-        "desc": "Yearly church declarations"
-      },
-      "notifications": {
-        "title": "Notifications",
-        "desc": "Smart push alerts"
-      },
-      "darkMode": {
-        "title": "Dark Mode",
-        "desc": "Easy on the eyes"
-      },
-      "text": {
-        "title": "Text Settings",
-        "desc": "Adjustable font size"
-      },
-      "timezones": {
-        "title": "Timezones",
-        "desc": "Auto-adjusted times"
-      },
-      "privacy": {
-        "title": "Privacy",
-        "desc": "Biometric protection"
-      }
-    },
-    "stats": {
-      "users": "Active Users",
-      "countries": "Countries",
-      "prayers": "Daily Prayers",
-      "rating": "App Rating"
+      "label": "Bible Study",
+      "title": "Keep your thoughts beside the Word.",
+      "body": "Keep a Bible translation on your phone for time offline. Highlight a verse, add a note or share it as an image. Offline access depends on the translation."
     },
     "gift": {
-      "eyebrow": "Gift a Devotional",
-      "titlePrefix": "Don't Just Grow,",
-      "titleAccent": "Impact.",
-      "body": "Sponsor someone's daily walk with God. Gift them access to the full e-devotional — fresh content every morning, audio readings, scripture, and memory verses.",
-      "cta": "Gift a devotional",
-      "targeted": {
-        "title": "Gift to specific people",
-        "desc": "Send directly to someone's email. They receive a personal claim link and can activate their devotional access straight from the web."
+      "title": "Share the gift of a daily devotional.",
+      "body": "Send devotional access to someone you love by email, or share a single gift link with your whole group. They can read and listen in the NSPPD app."
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "cost": {
+        "question": "Is the NSPPD app free to download?",
+        "answer": "Yes. Download it for free on iOS and Android. Full access to the Streams of Joy devotional, including past readings and audio, requires a subscription or a gift."
       },
-      "batch": {
-        "title": "Gift to a group",
-        "desc": "Generate a shareable code link — ideal for churches, outreach programmes, and community events."
+      "time": {
+        "question": "What if I miss live prayer?",
+        "answer": "Open Today in the app and choose Watch replay. You can also set a reminder for the next prayer in your time zone."
+      },
+      "language": {
+        "question": "Which languages can I use?",
+        "answer": "The app is available in English, French, German, Italian, Portuguese and Spanish. The languages available for individual messages may vary."
+      },
+      "community": {
+        "question": "How can I stay connected to Streams of Joy?",
+        "answer": "Open Church to find a nearby Streams of Joy branch and get directions. In Pray, you can follow prayer lists from the church or send a request."
+      },
+      "welcome": {
+        "question": "Do I need to belong to Streams of Joy?",
+        "answer": "No. Streams of Joy brings Christians from different denominations together in prayer. You’re welcome to join from your own church or explore the app if you’re new to faith."
       }
     },
-    "download": {
-      "eyebrow": "Get Started",
-      "titlePrefix": "Download",
-      "titleAccent": "Free Today",
-      "body": "Start your spiritual journey with Streams of Joy. Available on iOS and Android.",
-      "appStore": "Download on the App Store",
-      "googlePlay": "Get it on Google Play"
-    },
+    "closing": "What God cannot do does not exist.",
     "footer": {
-      "body": "Your complete spiritual companion. Daily devotionals, live prayer, sermons, and more.",
-      "features": "Features",
-      "allFeatures": "All Features",
-      "company": "Company",
       "privacy": "Privacy",
       "terms": "Terms",
       "accountDeletion": "Account Deletion",
-      "support": "Support",
       "contact": "Contact"
+    },
+    "week": {
+      "heading": "Sunday’s message, Monday’s questions.",
+      "guide": {
+        "title": "Study the sermon",
+        "body": "Spend a few minutes a day with Sunday’s message. Over five days, read the passage, reflect on it and pray."
+      },
+      "ask": {
+        "title": "Ask a question",
+        "body": "“How do I forgive someone who hurt me?” See the Bible passages and sermon excerpts behind the answer."
+      },
+      "declare": {
+        "title": "Say it out loud",
+        "body": "Speak today’s declaration. Record it in your own voice or turn it into a card to share."
+      },
+      "moments": {
+        "title": "Share a moment",
+        "body": "Hear a line that reminds you of a friend? Send them the clip so they can listen right from that moment."
+      }
     }
   },
   "Payment": {
@@ -379,8 +276,8 @@
     },
     "anonymous": {
       "eyebrow": "Gift a Devotional",
-      "title": "Give the Gift of Daily Faith",
-      "body": "Enter your details so we can verify your identity and show you devotional gift plans for your location.",
+      "title": "Give someone a daily devotional.",
+      "body": "We’ll email you a code to verify your address, then show the gift plans available in your country.",
       "name": "Your name",
       "email": "Your email",
       "phone": "Your phone number",
@@ -391,7 +288,8 @@
       "sentTo": "We sent a 6-digit code to {email}.",
       "pricingCountry": "Pricing country: {country}",
       "codeNotAccepted": "Code not accepted — please try again",
-      "verifying": "Verifying…"
+      "verifying": "Verifying…",
+      "formTitle": "Your details"
     },
     "plan": {
       "title": "Choose a plan",
@@ -434,6 +332,28 @@
       "checkoutFailed": "Checkout failed",
       "redirecting": "Redirecting to payment…",
       "pay": "Complete gift purchase"
+    },
+    "validation": {
+      "nameRequired": "Enter your name.",
+      "validEmail": "Enter a valid email address.",
+      "validPhone": "Include your country code.",
+      "recipientsRequired": "Add at least one email address.",
+      "invalidRecipients": "Check these addresses: {emails}"
+    },
+    "scope": {
+      "region": "Gift region",
+      "local": "Local",
+      "global": "Global",
+      "localNote": "For recipients in {country}.",
+      "globalNote": "For recipients anywhere in the world.",
+      "subtotal": "Subtotal",
+      "discount": "Discount",
+      "validIn": "Redeemable in {countries}",
+      "started": "Checkout already started",
+      "sessionBody": "Your payment session is in progress. Return to it or start a new gift order.",
+      "returnToPayment": "Return to payment",
+      "restart": "Start over",
+      "note": "A short message for your recipients…"
     }
   },
   "GiftClaim": {
@@ -451,7 +371,7 @@
     "exhausted": "All seats have been claimed for this batch.",
     "steps": {
       "signIn": "Sign in",
-      "claim": "Get code",
+      "claim": "Activate",
       "openApp": "Open app"
     },
     "errors": {
@@ -469,13 +389,13 @@
       "title": "Sign in to receive your gift",
       "targetedBody": "Sign in using the same email address this gift was sent to.",
       "batchBody": "Sign in to claim your seat.",
-      "afterClaim": "Once you claim, you'll receive a code to enter in the NSPPD app and unlock your gift.",
+      "afterClaim": "Once you claim, the gift is added to the account you sign in with. There is no code to enter.",
       "notConfigured": "Sign-in not configured",
       "firebaseMissing": "Firebase environment variables are missing. Contact support.",
       "checking": "Checking sign-in status…",
       "google": "Continue with Google",
       "apple": "Continue with Apple",
-      "emailDisclaimer": "The email you sign in with will be tied to this gift code. Use the same email in the mobile app to access your gift.",
+      "emailDisclaimer": "This gift is added to the account you sign in with. Use the same email in the mobile app to access it.",
       "failed": "Sign-in failed"
     },
     "claim": {
@@ -483,12 +403,28 @@
       "defaultUser": "Streams of Joy user",
       "switchAccount": "Switch account",
       "title": "Claim your gift",
-      "bodyPrefix": "Tap the button below to generate your unique gift code. Enter that code in the",
+      "bodyPrefix": "Tap the button below to add this gift to the account you are signed in with. Then open the",
       "appName": "NSPPD mobile app",
-      "bodySuffix": "under Settings to activate your devotional access.",
+      "bodySuffix": "and sign in with the same email.",
       "unavailable": "Claim unavailable",
       "noSeats": "No seats remaining for this gift",
-      "getCode": "Get my gift code"
+      "activate": "Activate my gift"
+    },
+    "activated": {
+      "title": "Your gift is active",
+      "alreadyTitle": "This gift is already on your account",
+      "until": "Your access runs until {date}.",
+      "noDate": "Your access is active.",
+      "next": "Open the NSPPD app and sign in with {email} to start using it.",
+      "googlePlay": "Get it on Google Play",
+      "appStore": "Download on the App Store"
+    },
+    "held": {
+      "title": "Your gift is saved",
+      "body": "You already have an active subscription through the App Store or Google Play, and a gift cannot be added on top of it. We have kept this gift for {email}.",
+      "next": "Your gift will start automatically as soon as that subscription ends, and we will email you when it does. The subscription is currently paid until {date}, and the gift waits for as long as it keeps renewing.",
+      "nextNoDate": "Your gift will start automatically as soon as that subscription ends, and we will email you when it does.",
+      "retry": "Check again"
     },
     "success": {
       "title": "Your gift is ready!",
@@ -497,6 +433,13 @@
       "codeLabel": "Your gift code",
       "copyCode": "Copy gift code",
       "openApp": "Open NSPPD app"
+    },
+    "guide": {
+      "title": "How to redeem your gift",
+      "signIn": "Sign in to the NSPPD app with the same email you used to claim your gift.",
+      "settings": "Open Settings and choose “Redeem a Gift”.",
+      "redeem": "Paste your code and tap Redeem.",
+      "close": "Close"
     }
   },
   "Devotional": {
@@ -527,6 +470,11 @@
     "getOnAndroid": "Get on Android",
     "unavailableTitle": "Today's devotional is on its way",
     "unavailableForDate": "No devotional for {date}",
-    "missingDateNote": "We couldn't find that day's devotional."
+    "missingDateNote": "We couldn't find that day's devotional.",
+    "readOn": "Continue in the app",
+    "appHeading": "Make the reading your own.",
+    "readBenefit": "Open the full passage in your Bible translation.",
+    "listenBenefit": "Listen to the devotional on your way to work.",
+    "notesBenefit": "Highlight a line and write down what it means to you."
   }
 }

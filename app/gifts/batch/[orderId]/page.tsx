@@ -45,7 +45,7 @@ export async function generateMetadata({
 
   return createNoIndexMetadata(
     title,
-    `${seatSummary} Sign in to claim your redemption code and activate it in the mobile app.`,
+    `${seatSummary} Sign in to claim your gift and add it to your account for the mobile app.`,
     `/gifts/batch/${params.orderId}`,
   )
 }

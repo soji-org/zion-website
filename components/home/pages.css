@@ -1,0 +1,297 @@
+.inner-page {
+  --head: clamp(74px, 6.6vw, 106px);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+.inner-page > main {
+  flex: 1;
+}
+.inner-page .day-header {
+  border-bottom: 1px solid var(--line);
+}
+.inner-page .day-header .soj-nav a[href='/#faq'] {
+  display: none;
+}
+.inner-page h1 {
+  font-size: clamp(44px, 5vw, 84px);
+  line-height: 1.04;
+  max-width: none;
+  overflow-wrap: anywhere;
+}
+.inner-page h2 {
+  font-size: clamp(32px, 3.6vw, 58px);
+}
+.inner-page .day-button {
+  white-space: normal;
+  text-align: center;
+}
+.inner-page .day-header .day-button {
+  white-space: nowrap;
+}
+.reading-layout {
+  width: min(86%, 1340px);
+  margin: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 8%;
+  padding-block: clamp(60px, 6vw, 110px);
+}
+.reading-art {
+  aspect-ratio: 4/5;
+  border-radius: 50% 50% 4% 4% /40% 40% 3% 3%;
+  overflow: hidden;
+  background: #071d3a;
+}
+.reading-art img {
+  object-fit: cover;
+  object-position: 88% center;
+  width: 100%;
+  height: 100%;
+}
+.reading-meta,
+.reading-meta span,
+.reading-note,
+.reading-gift,
+.reading main a:not(.day-button),
+.reader-download li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.reading-meta,
+.reading-note {
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  font-size: 15px;
+  margin-bottom: 24px;
+  font-weight: 600;
+}
+.reading-meta span:first-child,
+.reading cite,
+.reading-note a {
+  font-weight: 700;
+  color: var(--red);
+}
+.reading-note {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 16px;
+}
+.reading .reading-author {
+  margin-top: 12px;
+  font-size: 17px;
+  font-weight: 620;
+}
+.reading-copy blockquote {
+  margin: 32px 0 26px;
+  padding-left: 24px;
+  border-left: 3px solid #d84b29;
+}
+.reading-copy blockquote p {
+  font:
+    470 clamp(22px, 1.82vw, 32px)/1.35 var(--fraunces),
+    serif;
+  letter-spacing: -0.016em;
+}
+.reading-copy cite {
+  display: block;
+  font-style: normal;
+  margin-top: 12px;
+}
+.reading .reading-excerpt {
+  font-size: clamp(18px, 1.4vw, 23px);
+  line-height: 1.64;
+  margin-top: 20px;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.reading-copy .day-button {
+  background: var(--red);
+  color: white;
+  margin-top: 28px;
+}
+.reader-download {
+  background: #0d2636;
+  color: var(--paper);
+  overflow: hidden;
+}
+.reader-download .day-width {
+  display: grid;
+  grid-template-columns: 55% 42%;
+  gap: 3%;
+  align-items: center;
+  padding-block: clamp(54px, 6vw, 90px);
+}
+.reader-phone {
+  isolation: isolate;
+  position: relative;
+}
+.reader-phone:before {
+  position: absolute;
+  content: '';
+  inset: 0;
+  margin: auto;
+  width: 93%;
+  aspect-ratio: 1;
+  background: #ffbf42 url('/home/day/morning.webp') left 40%/350% auto;
+  background-blend-mode: multiply;
+  border-radius: 50%;
+}
+.reader-phone .soj-phone {
+  width: min(56%, 278px);
+  margin: auto;
+  transform: rotate(5deg);
+}
+.reader-download ul {
+  display: grid;
+  gap: 16px;
+  margin: 30px 0;
+  font-size: clamp(17px, 1.36vw, 22px);
+}
+.reader-download li {
+  gap: 16px;
+}
+.reader-download li svg {
+  width: 21px;
+  flex: none;
+  color: #ffcc6a;
+}
+.reader-download .day-width p {
+  font-size: 14px;
+  max-width: 50ch;
+  color: #d8e1e4;
+  margin: 20px 0;
+}
+.reader-download .day-width a[href='/#features'] {
+  width: fit-content;
+  color: #ffcc6a;
+  font-weight: 650;
+}
+.reading-gift {
+  padding: 46px 6%;
+  background: #bae3fa;
+  justify-content: center;
+  font-size: clamp(18px, 1.5vw, 24px);
+  font-weight: 670;
+}
+.reading-gift svg {
+  flex: none;
+}
+.reading-gift a:hover,
+.reading-note a:hover,
+.reader-download a[href='/#features']:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 1050px) {
+  .inner-page .day-header .soj-nav a[href='/#faq'] {
+    display: block;
+  }
+  .reading-layout {
+    width: 90%;
+    gap: 5%;
+  }
+}
+@media (max-width: 760px) {
+  .reading-layout {
+    width: 88%;
+    display: flex;
+    flex-direction: column;
+    gap: 34px;
+    padding-block: 40px;
+  }
+  .reading-art {
+    width: 100%;
+    aspect-ratio: 1.85;
+    border-radius: 18px;
+  }
+  .reading-art img {
+    object-position: right 41%;
+  }
+  .reading-meta {
+    font-size: 14px;
+    gap: 10px 14px;
+  }
+  .reading-meta span:first-child {
+    width: 100%;
+  }
+  .reading-copy blockquote {
+    margin-block: 24px;
+    padding-left: 16px;
+  }
+  .reader-download .day-width {
+    display: flex;
+    flex-direction: column;
+    gap: 44px;
+  }
+  .reader-phone {
+    width: min(87%, 350px);
+  }
+  .reader-download .soj-stores {
+    justify-content: flex-start;
+  }
+  .reading-gift {
+    padding-block: 30px;
+    gap: 16px;
+  }
+  .reading-gift a {
+    flex: 1;
+    justify-content: space-between;
+  }
+}
+.legal main {
+  max-width: 810px;
+}
+.legal main h2 {
+  font-size: clamp(25px, 2.3vw, 34px);
+  line-height: 1.15;
+}
+.legal main .text-ember,
+.legal main a {
+  color: var(--red);
+  font-weight: 650;
+}
+.legal main a:hover {
+  text-decoration: underline;
+}
+.legal main p,
+.legal main li {
+  line-height: 1.65;
+}
+.legal main p.uppercase {
+  font-size: 14px;
+}
+.legal main .bg-charcoal\/5 {
+  background: #ffedcb;
+}
+.account-page {
+  --card: 42 100% 99%;
+  --background: 42 100% 99%;
+  --foreground: 202 61% 13%;
+  --card-foreground: 202 61% 13%;
+  --primary: 202 61% 13%;
+  --primary-foreground: 42 100% 98%;
+  --ring: 11 75% 42%;
+  --muted-foreground: 202 16% 36%;
+  --input: 202 18% 77%;
+  --border: 202 16% 82%;
+  --muted: 36 60% 88%;
+  --radius: 12px;
+}
+.account-page main .text-primary {
+  color: var(--red);
+}
+.account-page main p {
+  font-size: 1rem;
+}
+.account-page main p.text-sm {
+  font-size: 0.9rem;
+}
+.account-page main button[type='submit'] {
+  border-radius: 50px;
+  min-height: 48px;
+}
+.account-page main h1 {
+  font-size: clamp(38px, 5vw, 60px);
+}

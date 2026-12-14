@@ -39,7 +39,7 @@ export async function generateMetadata({
 
   return createNoIndexMetadata(
     title,
-    'Sign in to claim your Streams of Joy gift, get your redemption code, and activate it in the mobile app.',
+    'Sign in to claim your Streams of Joy gift and add it to your account for the mobile app.',
     `/gifts/claim/${params.claimToken}`,
   )
 }

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { createPageMetadata } from '@/lib/seo'
 
+import { InnerPage } from '@/components/home/frame'
 import { RequestDeletionClient } from './RequestDeletionClient'
 
 export const metadata: Metadata = createPageMetadata({
@@ -12,5 +13,9 @@ export const metadata: Metadata = createPageMetadata({
 })
 
 export default function RequestDeletionPage() {
-  return <RequestDeletionClient />
+  return (
+    <InnerPage variant="account-page">
+      <RequestDeletionClient />
+    </InnerPage>
+  )
 }

@@ -1,8 +1,7 @@
 import createNextIntlPlugin from 'next-intl/plugin'
-import { initOpenNextCloudflareForDev } from '@opennextjs/cloudflare'
 
-initOpenNextCloudflareForDev()
-
+// The deletion API loads the Cloudflare context asynchronously in getDB().
+// No database or local Wrangler state is needed to build or preview the site.
 const withNextIntl = createNextIntlPlugin('./i18n/request.ts')
 
 const config = {

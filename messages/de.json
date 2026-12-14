@@ -8,239 +8,152 @@
     "backToStreams": "Zurück zu Streams of Joy",
     "returnHome": "Zur Startseite"
   },
+  "Day": {
+    "morning": {
+      "label": "Morgens",
+      "title": "Beten wir gemeinsam.",
+      "body": "In der NSPPD-App kannst du mit uns beten, Andachten lesen und die Bibel studieren, egal welcher Kirche du angehörst."
+    },
+    "afternoon": {
+      "label": "Mittags",
+      "title": "Unterwegs.",
+      "body": "Hör einen Ausschnitt aus der Predigt von Pastor Jerry Eze. In der NSPPD-App kannst du Predigten für den Heimweg offline speichern."
+    },
+    "evening": {
+      "label": "Abends",
+      "title": "Im Glauben.",
+      "body": "„Ich bin in ihm verwurzelt und auf ihn gegründet. In dieser Zeit bleibe ich standhaft.“"
+    },
+    "period": "Tageszeit",
+    "begin": "Eine Minute beten",
+    "pause": "Pause",
+    "resume": "Weiter",
+    "repeat": "Erneut beten",
+    "waves": "Meeresrauschen",
+    "close": "Gebet beenden",
+    "copy": "Bekenntnis kopieren",
+    "copied": "Kopiert",
+    "verse": "Kolosser 2,7",
+    "download": "Nimm NSPPD mit.",
+    "thanks": "Atme langsam ein. Danke Gott für etwas Kleines, das dir heute Freude bereitet hat.",
+    "ask": "Was beschäftigt dich? Sag es Gott in deinen eigenen Worten.",
+    "trust": "Denk an jemanden, der Gebet braucht. Bitte Gott, dieser Person nahe zu sein.",
+    "amen": "Amen. Nimm dieses Gebet mit in deinen Tag.",
+    "replay": "Aufzeichnungen ansehen"
+  },
   "Home": {
     "nav": {
-      "features": "Funktionen",
-      "devotionals": "Andachten",
-      "prayer": "Gebet",
-      "sermons": "Predigten",
-      "study": "Studium",
-      "churchWebsite": "Kirchenwebsite"
+      "features": "App entdecken",
+      "today": "Heutige Andacht",
+      "gift": "Andacht verschenken",
+      "faq": "FAQ",
+      "download": "App laden",
+      "church": "Kirchenwebsite"
     },
     "hero": {
-      "eyebrow": "Dein kompletter geistlicher Begleiter",
-      "titlePrefix": "Was Gott",
-      "titleAccent": "nicht kann",
-      "titleSuffix": "existiert nicht.",
-      "body": "Tägliche Andachten, Live-Gebete, Predigtbibliothek, Bibelstudium und mehr in einer schönen App.",
-      "live": "NSPPD täglich live um 7:00 WAT"
+      "dark": "Dein täglicher Altar.",
+      "first": "Nimm dir Zeit",
+      "second": "für Gott.",
+      "one": "Eine Familie.",
+      "two": "Ein Altar.",
+      "body": "Bete live mit Pastor Jerry Eze, lies die heutige Andacht und nimm Gottes Wort mit in deinen Tag.",
+      "family": "Bete montags bis freitags mit der NSPPD-Familie. Nach dem Livestream kannst du weiterbeten, Predigten hören und die Bibel studieren.",
+      "listen": "Predigt anhören",
+      "nextPhoto": "Nächstes Foto",
+      "prevPhoto": "Vorheriges Foto",
+      "explore": "Entdecke die NSPPD-App",
+      "schedule": "Mo–Fr um 7 Uhr (WAT)",
+      "play": "Predigt anhören",
+      "pause": "Wiedergabe anhalten",
+      "apple": "Laden im",
+      "google": "JETZT BEI"
     },
-    "quick": {
-      "daily": {
-        "title": "Tägliche Andachten",
-        "desc": "Mit Audio & Übersetzungen"
-      },
-      "streaks": {
-        "title": "Gebetsserien",
-        "desc": "Beständigkeit verfolgen"
-      },
-      "sermons": {
-        "title": "Predigtbibliothek",
-        "desc": "Offline hören"
-      },
-      "bible": {
-        "title": "Bibelstudium",
-        "desc": "Mehrere Versionen"
-      }
-    },
-    "ticker": {
-      "users": "2M+ Nutzer",
-      "countries": "150+ Länder",
-      "prayers": "500K tägliche Gebete",
-      "rating": "4,9 App-Bewertung",
-      "languages": "In 6 Sprachen verfügbar",
-      "sermons": "10.000+ Predigten"
-    },
-    "features": {
-      "eyebrow": "Alles, was du brauchst",
-      "titlePrefix": "Eine App,",
-      "titleAccent": "Endloses Wachstum",
-      "body": "Wir haben alle Werkzeuge, die du für deine geistliche Reise brauchst, in ein wunderschön gestaltetes Erlebnis zusammengefasst. Keine Ablenkungen, nur Wachstum."
-    },
-    "core": {
-      "daily": {
-        "title": "Tägliche Andachten",
-        "desc": "Täglich frische Inhalte mit Audio-Lesungen, Schrifttext, Merkverser und mehrsprachiger Unterstützung."
-      },
-      "streaks": {
-        "title": "Gebetsserien",
-        "desc": "Setze tägliche Ziele, verfolge deine Beständigkeit mit visuellen Fortschrittsringen und unterbriche niemals deine Feuerkette."
-      },
-      "sermons": {
-        "title": "Predigtbibliothek",
-        "desc": "Durchsuche nach Serien oder Playlists mit Geschwindigkeitssteuerung, Wellenformvisualisierung und Offline-Downloads."
-      },
-      "bible": {
-        "title": "Bibelstudium",
-        "desc": "Mehrere Bibelversionen, Verssuche, integrierte Schriftlesungen und globale Suche über alle Ressourcen."
-      },
-      "prayer": {
-        "title": "Gebetsverwaltung",
-        "desc": "Erstelle Gebetslisten, setze Timer, aktiviere den Fokusmodus mit Umgebungsklängen und schütze private Gebete mit Biometrie."
-      },
-      "study": {
-        "title": "Selbststudium-Hub",
-        "desc": "Deine Notizen, Lesezeichen und Markierungen alle an einem Ort, verknüpft mit Andachten und Predigten."
-      },
-      "notifications": {
-        "title": "Smarte Benachrichtigungen",
-        "desc": "Verpasse nie eine Andacht oder Gebetszeit mit anpassbaren Push-Benachrichtigungen und Unterstützung für stille Stunden."
-      },
-      "events": {
-        "title": "Kirchenveranstaltungen",
-        "desc": "Durchsuche kommende Veranstaltungen, melde dich zur Teilnahme oder als Freiwilliger an und erhalte Erinnerungen für wichtige Dinge."
-      },
-      "language": {
-        "title": "Mehrsprachig",
-        "desc": "Vollständige App-Erfahrung auf Englisch, Italienisch, Spanisch, Deutsch, Französisch und Portugiesisch. Sprache jederzeit wechseln."
-      }
+    "prev": "Vorherige Funktion",
+    "next": "Nächste Funktion",
+    "watch": "Auf YouTube ansehen",
+    "live": {
+      "next": "Nächstes Livegebet",
+      "label": "NSPPD Live",
+      "title": "Bete live oder später mit.",
+      "body": "Pastor Jerry Eze leitet montags bis freitags das Gebet „New Season Prophetic Prayers and Declarations“ (NSPPD). Stell dir in der App eine Erinnerung ein oder bete mit der Aufzeichnung."
     },
     "devotionals": {
-      "eyebrow": "Tägliche Andachten",
-      "titlePrefix": "Starte jeden Tag",
-      "titleAccent": "Mit Absicht",
-      "body": "Täglich frische Andachtsinhalte mit schönen Titelbildern, Audio-Lesungen, Schriftpassagen und Merkverser zum Mitnehmen.",
-      "tools": {
-        "audio": "Audio-Player für freihändiges Hören",
-        "languages": "In 6 Sprachen verfügbar",
-        "calendar": "Monatliche Kalendernavigation",
-        "highlight": "Passagen mit Farbauswahl markieren",
-        "quoteCards": "Teilbare Zitatkarten erstellen",
-        "bookmark": "Lesezeichen setzen und Notizen machen"
-      }
-    },
-    "mock": {
-      "devotionalTitle": "Im Glauben wandeln",
-      "readTime": "8 Min. Lesezeit",
-      "audio": "Audio",
-      "memoryVerse": "Merkvers",
-      "sermonTitle": "Die Kraft des Glaubens"
+      "label": "Andachten",
+      "title": "Ein Wort für diesen Morgen.",
+      "body": "Lies die Andacht und die passende Bibelstelle. Markiere einen Satz, höre die Andacht unterwegs und kehre später zu deinen Notizen zurück."
     },
     "prayer": {
-      "eyebrow": "Gebet & Ziele",
-      "titlePrefix": "Baue dein",
-      "titleAccent": "Gebetsleben",
-      "managementTitle": "Gebetsverwaltung",
-      "managementBody": "Erstelle und organisiere Gebetslisten mit leistungsstarken Werkzeugen, die deine Gebetspraxis vertiefen.",
-      "streaksTitle": "Tägliche Serien",
-      "streaksBody": "Setze tägliche Andachtsziele und verfolge deine Beständigkeit mit schönen Visualisierungen.",
-      "progress": "Heutiger Fortschritt",
-      "tools": {
-        "private": "Private Gebete mit Face ID",
-        "timer": "Gebets-Timer mit Countdown",
-        "focus": "Fokusmodus-Integration",
-        "sounds": "Ambiente Hintergrundklänge",
-        "community": "Vorgeschlagene Gemeinschaftsgebete",
-        "reorder": "Zum Neuanordnen ziehen"
-      }
+      "label": "Gebetslisten",
+      "title": "Deine Gebete immer dabei.",
+      "body": "Erzähle „Hilf mir zu beten“, was dich bewegt. Speichere die vorgeschlagenen Gebetsanliegen mit Bibelstellen. Wenn die App nachfragt, markiere ein Gebet als erhört oder bete weiter."
     },
-    "live": {
-      "eyebrow": "NSPPD Feuergebete",
-      "titlePrefix": "Millionen beitreten",
-      "titleAccent": "Täglich live",
-      "body": "Die nationale Gebetssitzung mit Pastor Jerry Eze. Schließe dich jeden Werktagmorgen Gläubigen weltweit für kraftvolles Gebet an.",
-      "stats": {
-        "wat": "WAT täglich",
-        "liveValue": "Live",
-        "status": "Statuserkennung",
-        "replayValue": "Wiederholung",
-        "replay": "Danach verfügbar",
-        "timezoneValue": "Zeitzone",
-        "timezone": "Automatisch angepasst"
-      }
+    "focus": {
+      "label": "Gebetsmodus",
+      "title": "Ein paar Minuten allein mit Gott.",
+      "body": "Wähle Dauer und Hintergrundklänge. Bete Schritt für Schritt für die Anliegen des heutigen NSPPD und lies die passenden Bibelverse direkt dazu."
     },
     "sermons": {
-      "eyebrow": "Predigtbibliothek",
-      "titlePrefix": "Tausende von",
-      "titleAccent": "Botschaften",
-      "body": "Durchsuche Predigten nach Serien oder Playlists. Unser leistungsstarker Audio-Player hält dich mit Wellenformvisualisierung und nahtloser Hintergrundwiedergabe engagiert.",
-      "pausePreview": "Predigtvorschau pausieren",
-      "tools": {
-        "player": "Vollständiger Audio-Player mit Suchen und Überspringen",
-        "speed": "Variable Wiedergabegeschwindigkeit",
-        "waveform": "Audio-Wellenformvisualisierung",
-        "download": "Für Offline-Hören herunterladen",
-        "share": "Predigtclips mit Freunden teilen",
-        "notes": "Notizen mit bestimmten Predigten verknüpfen"
-      }
+      "label": "Predigten",
+      "title": "Hör die Stelle noch einmal, die dich berührt hat.",
+      "body": "Springe zu einem Kapitel, lies die Mitschrift oder notiere einen Gedanken genau an der Stelle, die dich berührt. Speichere die Predigt offline oder teile einen kurzen Clip."
     },
     "study": {
-      "eyebrow": "Selbststudium-Hub",
-      "titlePrefix": "All dein Studium",
-      "titleAccent": "An einem Ort",
-      "notes": {
-        "title": "Notizen",
-        "desc": "Rich-Text-Notizen verknüpft mit Andachten und Predigten. Suche, filtere und organisiere deine Gedanken."
+      "label": "Bibelstudium",
+      "title": "Deine Gedanken direkt am Bibeltext.",
+      "body": "Lade eine Bibelübersetzung für unterwegs herunter. Markiere einen Vers, ergänze eine Notiz oder teile ihn als Bild. Der Offline-Zugriff hängt von der Übersetzung ab."
+    },
+    "gift": {
+      "title": "Verschenke eine tägliche Andacht.",
+      "body": "Versende einen Zugang per E-Mail oder teile einen Geschenklink mit deiner Gruppe. Alle Beschenkten können die Andachten in der NSPPD-App lesen und hören."
+    },
+    "faq": {
+      "title": "Häufige Fragen",
+      "cost": {
+        "question": "Ist der Download kostenlos?",
+        "answer": "Ja, für iOS und Android. Für den vollen Zugriff auf die Andachten von Streams of Joy mit Archiv und Audio brauchst du ein eigenes oder geschenktes Abo."
       },
-      "bookmarks": {
-        "title": "Lesezeichen",
-        "desc": "Speichere deine Lieblings-Andachten und -Predigten für schnellen Zugriff jederzeit."
+      "time": {
+        "question": "Was passiert, wenn ich das Livegebet verpasse?",
+        "answer": "Öffne „Heute“ in der App und wähle „Aufzeichnung ansehen“. Du kannst dich in deiner Zeitzone an das nächste Gebet erinnern lassen."
       },
-      "highlights": {
-        "title": "Markierungen",
-        "desc": "Farblich markierte Passagen aus deinen Lesungen, alle in einer durchsuchbaren Ansicht."
+      "language": {
+        "question": "Welche Sprachen gibt es?",
+        "answer": "Die App gibt es auf Deutsch, Englisch, Französisch, Italienisch, Portugiesisch und Spanisch. Die Sprachen einzelner Botschaften können variieren."
+      },
+      "community": {
+        "question": "Wie bleibe ich mit Streams of Joy verbunden?",
+        "answer": "Unter Kirche findest du eine Streams of Joy-Gemeinde und den Weg dorthin. Unter Gebet findest du Gebetslisten der Kirche und kannst eigene Anliegen senden."
+      },
+      "welcome": {
+        "question": "Muss ich zu Streams of Joy gehören?",
+        "answer": "Nein. Bei Streams of Joy beten Christen verschiedener Konfessionen gemeinsam. Auch wenn du den Glauben gerade erst entdeckst, bist du willkommen."
       }
     },
-    "more": {
-      "eyebrow": "Und so vieles mehr",
-      "title": "Für deine Reise gebaut",
-      "events": {
-        "title": "Kirchenveranstaltungen",
-        "desc": "Anmelden & ehrenamtlich tätig sein"
-      },
-      "giving": {
-        "title": "Spenden",
-        "desc": "Abonnements & einmalig"
-      },
-      "declarations": {
-        "title": "Erklärungen",
-        "desc": "Jährliche Kirchenerklärungen"
-      },
-      "notifications": {
-        "title": "Benachrichtigungen",
-        "desc": "Smarte Push-Benachrichtigungen"
-      },
-      "darkMode": {
-        "title": "Dunkelmodus",
-        "desc": "Augenschonend"
-      },
-      "text": {
-        "title": "Texteinstellungen",
-        "desc": "Anpassbare Schriftgröße"
-      },
-      "timezones": {
-        "title": "Zeitzonen",
-        "desc": "Automatisch angepasste Zeiten"
-      },
-      "privacy": {
-        "title": "Datenschutz",
-        "desc": "Biometrischer Schutz"
-      }
-    },
-    "stats": {
-      "users": "Aktive Nutzer",
-      "countries": "Länder",
-      "prayers": "Tägliche Gebete",
-      "rating": "App-Bewertung"
-    },
-    "download": {
-      "eyebrow": "Jetzt starten",
-      "titlePrefix": "Kostenlos",
-      "titleAccent": "Heute laden",
-      "body": "Starte deine geistliche Reise mit Streams of Joy. Verfügbar für iOS und Android.",
-      "appStore": "Im App Store laden",
-      "googlePlay": "Bei Google Play holen"
-    },
+    "closing": "Es gibt nichts, was Gott nicht tun kann.",
     "footer": {
-      "body": "Dein kompletter geistlicher Begleiter. Tägliche Andachten, Live-Gebet, Predigten und mehr.",
-      "features": "Funktionen",
-      "allFeatures": "Alle Funktionen",
-      "company": "Unternehmen",
       "privacy": "Datenschutz",
       "terms": "Nutzungsbedingungen",
       "accountDeletion": "Konto löschen",
-      "support": "Support",
       "contact": "Kontakt"
+    },
+    "week": {
+      "heading": "Sonntags die Predigt, montags die Fragen.",
+      "guide": {
+        "title": "Die Predigt vertiefen",
+        "body": "Nimm dir fünf Tage lang ein paar Minuten für die Sonntagspredigt. Lies die Bibelstelle, denk darüber nach und bete."
+      },
+      "ask": {
+        "title": "Fragen stellen",
+        "body": "„Wie vergebe ich jemandem, der mich verletzt hat?“ Lies die Bibelstellen und Predigtauszüge, auf denen die Antwort beruht."
+      },
+      "declare": {
+        "title": "Laut aussprechen",
+        "body": "Sprich das heutige Bekenntnis laut aus. Nimm es mit deiner Stimme auf oder gestalte eine Karte zum Teilen."
+      },
+      "moments": {
+        "title": "Einen Moment teilen",
+        "body": "Ein Satz erinnert dich an jemanden? Schick der Person den Ausschnitt. Sie kann genau an dieser Stelle einsteigen."
+      }
     }
   },
   "Payment": {
@@ -363,8 +276,8 @@
     },
     "anonymous": {
       "eyebrow": "Website-Geschenk",
-      "title": "Einen Geschenkkauf starten",
-      "body": "Gib deine Daten ein, damit wir deine E-Mail verifizieren können, bevor wir Geschenkpläne für deinen Standort anzeigen.",
+      "title": "Verschenke eine tägliche Andacht.",
+      "body": "Wir schicken dir per E-Mail einen Bestätigungscode. Danach siehst du die Geschenkabos für dein Land.",
       "name": "Name",
       "email": "E-Mail",
       "phone": "Telefon",
@@ -375,7 +288,8 @@
       "sentTo": "Wir haben einen Code an {email} gesendet.",
       "pricingCountry": "Preisland: {country}",
       "codeNotAccepted": "Code nicht akzeptiert",
-      "verifying": "Wird verifiziert…"
+      "verifying": "Wird verifiziert…",
+      "formTitle": "Deine Angaben"
     },
     "plan": {
       "title": "Plan auswählen",
@@ -418,6 +332,28 @@
       "checkoutFailed": "Checkout fehlgeschlagen",
       "redirecting": "Weiterleitung…",
       "pay": "Jetzt bezahlen"
+    },
+    "validation": {
+      "nameRequired": "Gib deinen Namen ein.",
+      "validEmail": "Gib eine gültige E-Mail-Adresse ein.",
+      "validPhone": "Gib die Ländervorwahl an.",
+      "recipientsRequired": "Füge mindestens eine E-Mail-Adresse hinzu.",
+      "invalidRecipients": "Überprüfe diese Adressen: {emails}"
+    },
+    "scope": {
+      "region": "Region",
+      "local": "Lokal",
+      "global": "Weltweit",
+      "localNote": "Für Empfänger in {country}.",
+      "globalNote": "Für Empfänger in aller Welt.",
+      "subtotal": "Zwischensumme",
+      "discount": "Rabatt",
+      "validIn": "Einlösbar in {countries}",
+      "started": "Zahlung begonnen",
+      "sessionBody": "Du kannst die Zahlung fortsetzen oder eine neue Bestellung beginnen.",
+      "returnToPayment": "Zur Zahlung",
+      "restart": "Neu beginnen",
+      "note": "Eine kurze Nachricht für die Beschenkten…"
     }
   },
   "GiftClaim": {
@@ -435,7 +371,7 @@
     "exhausted": "Alle Plätze für dieses Sammelgeschenk wurden beansprucht.",
     "steps": {
       "signIn": "Anmelden",
-      "claim": "Einlösen",
+      "claim": "Aktivieren",
       "openApp": "App öffnen"
     },
     "errors": {
@@ -453,13 +389,13 @@
       "title": "Anmelden zum Einlösen",
       "targetedBody": "Verwende dieselbe E-Mail-Adresse, an die dieses Geschenk gesendet wurde.",
       "batchBody": "Melde dich an oder erstelle ein Konto, um einen Platz einzulösen.",
-      "afterClaim": "Nach dem Einlösen erhältst du einen Code, den du in der Streams of Joy App eingibst.",
+      "afterClaim": "Nach dem Einlösen wird das Geschenk dem Konto hinzugefügt, mit dem du dich anmeldest. Du musst keinen Code eingeben.",
       "notConfigured": "Anmeldung nicht konfiguriert",
       "firebaseMissing": "Firebase-Umgebungsvariablen fehlen. Kontaktiere den Support.",
       "checking": "Anmeldestatus wird überprüft…",
       "google": "Mit Google fortfahren",
       "apple": "Mit Apple fortfahren",
-      "emailDisclaimer": "Die E-Mail, mit der du dich anmeldest, wird mit diesem Geschenkcode verknüpft. Verwende dieselbe E-Mail in der App, um dein Abonnement zu nutzen.",
+      "emailDisclaimer": "Dieses Geschenk wird dem Konto hinzugefügt, mit dem du dich anmeldest. Verwende dieselbe E-Mail in der App, um darauf zuzugreifen.",
       "failed": "Anmeldung fehlgeschlagen"
     },
     "claim": {
@@ -467,12 +403,28 @@
       "defaultUser": "Streams of Joy Nutzer",
       "switchAccount": "Konto wechseln",
       "title": "Dein Geschenk einlösen",
-      "bodyPrefix": "Beim Einlösen wird ein Code generiert. Diesen Code gibst du in der",
+      "bodyPrefix": "Tippe auf die Schaltfläche unten, um dieses Geschenk dem Konto hinzuzufügen, mit dem du angemeldet bist. Öffne danach die",
       "appName": "Streams of Joy Mobile-App",
-      "bodySuffix": "ein, um dein Abonnement zu aktivieren.",
+      "bodySuffix": "und melde dich mit derselben E-Mail an.",
       "unavailable": "Einlösung nicht verfügbar",
       "noSeats": "Keine Plätze mehr verfügbar",
-      "getCode": "Meinen Geschenkcode erhalten"
+      "activate": "Mein Geschenk aktivieren"
+    },
+    "activated": {
+      "title": "Dein Geschenk ist aktiv",
+      "alreadyTitle": "Dieses Geschenk ist bereits in deinem Konto",
+      "until": "Dein Zugang läuft bis zum {date}.",
+      "noDate": "Dein Zugang ist aktiv.",
+      "next": "Öffne die Streams of Joy App und melde dich mit {email} an, um loszulegen.",
+      "googlePlay": "Jetzt bei Google Play",
+      "appStore": "Laden im App Store"
+    },
+    "held": {
+      "title": "Dein Geschenk ist gespeichert",
+      "body": "Du hast bereits ein aktives Abonnement über den App Store oder Google Play, und ein Geschenk kann nicht zusätzlich darauf angerechnet werden. Wir haben dieses Geschenk für {email} aufbewahrt.",
+      "next": "Dein Geschenk startet automatisch, sobald dieses Abonnement endet, und wir benachrichtigen dich dann per E-Mail. Das Abonnement ist derzeit bis zum {date} bezahlt; solange es sich verlängert, wartet das Geschenk.",
+      "nextNoDate": "Dein Geschenk startet automatisch, sobald dieses Abonnement endet, und wir benachrichtigen dich dann per E-Mail.",
+      "retry": "Erneut prüfen"
     },
     "success": {
       "title": "Geschenk eingelöst!",
@@ -481,6 +433,13 @@
       "codeLabel": "Dein Geschenkcode",
       "copyCode": "Geschenkcode kopieren",
       "openApp": "Streams of Joy App öffnen"
+    },
+    "guide": {
+      "title": "Geschenk einlösen",
+      "signIn": "Melde dich in der NSPPD-App mit der E-Mail-Adresse an, mit der du dein Geschenk angenommen hast.",
+      "settings": "Wähle in den Einstellungen „Geschenk einlösen“.",
+      "redeem": "Füge den Code ein und tippe auf Einlösen.",
+      "close": "Schließen"
     }
   },
   "Devotional": {
@@ -511,6 +470,11 @@
     "getOnAndroid": "Für Android laden",
     "unavailableTitle": "Die heutige Andacht ist unterwegs",
     "unavailableForDate": "Keine Andacht für den {date}",
-    "missingDateNote": "Wir konnten die Andacht dieses Tages nicht finden."
+    "missingDateNote": "Wir konnten die Andacht dieses Tages nicht finden.",
+    "readOn": "In der App weiterlesen",
+    "appHeading": "Vertiefe deine Lektüre.",
+    "readBenefit": "Lies den ganzen Abschnitt in deiner Bibelübersetzung.",
+    "listenBenefit": "Hör dir die Andacht auf dem Weg zur Arbeit an.",
+    "notesBenefit": "Markiere einen Satz und notiere, was er für dich bedeutet."
   }
 }

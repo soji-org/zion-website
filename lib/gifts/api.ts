@@ -143,7 +143,20 @@ export type ClaimResult = {
   code: string | null
   codeExpiresAt?: string | null
   redeemedAt?: string | null
+  /**
+   * Present when the gift was claimed with `activate`:
+   *  - `activated`: access was added to the account just now.
+   *  - `already_active`: this gift was added to this account earlier.
+   *  - `held`: kept for this account, to be activated later (see `holdUntil`).
+   * Absent from a backend that only issues codes; `code` is set instead.
+   */
+  activation?: GiftActivationState
+  accessUntil?: string | null
+  holdReason?: 'ACTIVE_STORE_SUBSCRIPTION' | null
+  holdUntil?: string | null
 }
+
+export type GiftActivationState = 'activated' | 'already_active' | 'held'
 
 const API_BASE = process.env.NEXT_PUBLIC_API_BASE_URL?.replace(/\/$/, '') ?? ''
 
@@ -251,11 +264,15 @@ export function previewBatch(orderId: string) {
   return giftRequest<BatchPreview>(`/subscription/gifts/batch/${encodeURIComponent(orderId)}`)
 }
 
+/**
+ * Claims the gift and applies it to the signed-in account in one step, so the
+ * recipient never has to enter a code in the app.
+ */
 export function claimGift(payload: { claimToken?: string; batchOrderId?: string }, firebaseIdToken: string) {
   return giftRequest<ClaimResult>('/subscription/gifts/claim', {
     method: 'POST',
     token: firebaseIdToken,
-    body: JSON.stringify(payload),
+    body: JSON.stringify({ ...payload, activate: true }),
   })
 }
 

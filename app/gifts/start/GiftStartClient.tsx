@@ -4,7 +4,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react'
 import type { FormEvent } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
-import { useTranslations } from 'next-intl'
+import { useLocale, useTranslations } from 'next-intl'
 import { ArrowLeft, ArrowRight, Check, Gift, Globe2, Info, Loader2, Mail, MapPin, Phone, ShieldCheck, User, Users } from 'lucide-react'
 
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
@@ -74,6 +74,8 @@ function persistHandoffTokenInUrl(token: string, url?: string) {
 
 export function GiftStartClient({ token }: { token?: string }) {
   const common = useTranslations('Common')
+  const home = useTranslations('Home')
+  const locale = useLocale()
   const t = useTranslations('GiftStart')
   const [loadState, setLoadState] = useState<LoadState>('loading')
   const [step, setStep] = useState<Step>(1)
@@ -157,7 +159,7 @@ export function GiftStartClient({ token }: { token?: string }) {
     isValidEmail(anonymousDetails.email) &&
     isValidPhone(anonymousDetails.phone)
 
-  const nameError = detailsTouched && anonymousDetails.name.trim().length <= 1 ? t('validation.nameRequired') : null
+  const nameError = detailsTouched && anonymousDetails.name && anonymousDetails.name.trim().length <= 1 ? t('validation.nameRequired') : null
   const emailError = detailsTouched && anonymousDetails.email.trim() && !isValidEmail(anonymousDetails.email) ? t('validation.validEmail') : null
   const phoneError = detailsTouched && anonymousDetails.phone.trim() && !isValidPhone(anonymousDetails.phone) ? t('validation.validPhone') : null
 
@@ -279,8 +281,8 @@ export function GiftStartClient({ token }: { token?: string }) {
 
   if (loadState === 'loading') {
     return (
-      <main className="grid min-h-[100svh] place-items-center bg-stone-50">
-        <div className="flex flex-col items-center gap-3 text-stone-900/50">
+      <main className="gift-status grid place-items-center">
+        <div className="flex flex-col items-center gap-3 text-[#0d2636]/70">
           <Loader2 className="h-6 w-6 animate-spin" />
           <p className="text-sm">{t('loading')}</p>
         </div>
@@ -290,63 +292,55 @@ export function GiftStartClient({ token }: { token?: string }) {
 
   if (loadState === 'anonymous') {
     return (
-      <main className="min-h-[100svh] bg-stone-50 text-stone-900">
-        <header className="border-b border-stone-200 bg-stone-50">
-          <div className="mx-auto max-w-2xl px-4 py-4 md:px-8">
-            <Link href="/" className="inline-flex min-h-[44px] items-center" aria-label={common('streamsHome')}>
-              <Image
-                src="/streams-of-joy-logo.svg"
-                alt="Streams of Joy"
-                width={40}
-                height={40}
-                className="h-10 w-10"
-              />
-            </Link>
+      <main className="gift-start">
+        <section className="gift-intro">
+          <div>
+            <h1>{t('anonymous.title')}</h1>
+            <p>{home('gift.body')}</p>
           </div>
-        </header>
-
-        <div className="mx-auto max-w-2xl px-4 py-10 md:px-8 md:py-16">
-          <div className="mb-8 border-b border-stone-200 pb-5">
-            <p className="text-xs uppercase tracking-wide text-stone-900/35">{t('anonymous.eyebrow')}</p>
-            <h1 className="mt-3 text-3xl font-light tracking-tight md:text-4xl">
-              {t('anonymous.title')}
-            </h1>
-            <p className="mt-3 max-w-[58ch] leading-relaxed text-stone-900/55">
-              {t('anonymous.body')}
-            </p>
-          </div>
-
+          <Image width={1774} height={887} src="/home/day/gifting.webp" alt="" priority unoptimized/>
+        </section>
+        <section className="gift-form">
+          <h2>{anonymousStep === 'details' ? t('anonymous.formTitle') : t('anonymous.otp')}</h2>
+          {anonymousStep === 'details' && <p>{t('anonymous.body')}</p>}
           {anonymousStep === 'details' ? (
-            <form onSubmit={handleAnonymousOtpRequest} className="border border-stone-200 bg-white p-6 md:p-8">
+            <form onSubmit={handleAnonymousOtpRequest} className="gift-entry">
               <div className="grid gap-5">
                 <div className="grid gap-2">
-                  <Label htmlFor="gifter-name" className="text-sm text-stone-900/65">
+                  <Label htmlFor="gifter-name" className="text-sm text-[#0d2636]/65">
                     {t('anonymous.name')}
                   </Label>
                   <div className="relative">
-                    <User className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-stone-900/30" />
+                    <User className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#0d2636]/60" />
                     <Input
                       id="gifter-name"
+                      onBlur={() => setDetailsTouched(true)}
+                      aria-invalid={Boolean(nameError)}
+                      aria-describedby={nameError ? "gifter-name-error" : undefined}
                       autoComplete="name"
                       value={anonymousDetails.name}
                       onChange={(event) => {
                         setAnonymousDetails((current) => ({ ...current, name: event.target.value }))
                         setAnonymousError(null)
                       }}
-                      className="h-11 rounded-none pl-9"
+                      className="h-11 rounded-xl pl-9"
                       required
                     />
                   </div>
+                  {nameError && <p className="text-sm text-red-700" id="gifter-name-error">{nameError}</p>}
                 </div>
 
                 <div className="grid gap-2">
-                  <Label htmlFor="gifter-email" className="text-sm text-stone-900/65">
+                  <Label htmlFor="gifter-email" className="text-sm text-[#0d2636]/65">
                     {t('anonymous.email')}
                   </Label>
                   <div className="relative">
-                    <Mail className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-stone-900/30" />
+                    <Mail className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#0d2636]/60" />
                     <Input
                       id="gifter-email"
+                      onBlur={() => setDetailsTouched(true)}
+                      aria-invalid={Boolean(emailError)}
+                      aria-describedby={emailError ? "gifter-email-error" : undefined}
                       type="email"
                       autoComplete="email"
                       value={anonymousDetails.email}
@@ -354,20 +348,24 @@ export function GiftStartClient({ token }: { token?: string }) {
                         setAnonymousDetails((current) => ({ ...current, email: event.target.value }))
                         setAnonymousError(null)
                       }}
-                      className="h-11 rounded-none pl-9"
+                      className="h-11 rounded-xl pl-9"
                       required
                     />
                   </div>
+                  {emailError && <p className="text-sm text-red-700" id="gifter-email-error">{emailError}</p>}
                 </div>
 
                 <div className="grid gap-2">
-                  <Label htmlFor="gifter-phone" className="text-sm text-stone-900/65">
+                  <Label htmlFor="gifter-phone" className="text-sm text-[#0d2636]/65">
                     {t('anonymous.phone')}
                   </Label>
                   <div className="relative">
-                    <Phone className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-stone-900/30" />
+                    <Phone className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#0d2636]/60" />
                     <Input
                       id="gifter-phone"
+                      onBlur={() => setDetailsTouched(true)}
+                      aria-invalid={Boolean(phoneError)}
+                      aria-describedby={phoneError ? "gifter-phone-error" : undefined}
                       type="tel"
                       autoComplete="tel"
                       value={anonymousDetails.phone}
@@ -375,16 +373,17 @@ export function GiftStartClient({ token }: { token?: string }) {
                         setAnonymousDetails((current) => ({ ...current, phone: event.target.value }))
                         setAnonymousError(null)
                       }}
-                      className="h-11 rounded-none pl-9"
+                      className="h-11 rounded-xl pl-9"
                       placeholder="+447700900123"
                       required
                     />
                   </div>
+                  {phoneError && <p className="text-sm text-red-700" id="gifter-phone-error">{phoneError}</p>}
                 </div>
               </div>
 
               {anonymousError && (
-                <Alert variant="destructive" className="mt-5 rounded-none">
+                <Alert variant="destructive" className="mt-5 rounded-xl">
                   <AlertTitle>{t('anonymous.verificationFailed')}</AlertTitle>
                   <AlertDescription>{anonymousError}</AlertDescription>
                 </Alert>
@@ -394,7 +393,7 @@ export function GiftStartClient({ token }: { token?: string }) {
                 <button
                   type="submit"
                   disabled={anonymousLoading || !anonymousDetailsValid}
-                  className="inline-flex items-center gap-2 bg-stone-900 px-6 py-3 text-sm text-stone-50 hover:bg-[#7D30E0] disabled:opacity-40 motion-safe:transition motion-reduce:transition-none"
+                  className="inline-flex items-center gap-2 bg-[#0d2636] px-6 py-3 text-sm text-stone-50 hover:bg-[#bc361b] disabled:opacity-40 motion-safe:transition motion-reduce:transition-none"
                 >
                   {anonymousLoading
                     ? <><Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />{t('anonymous.sending')}</>
@@ -404,12 +403,12 @@ export function GiftStartClient({ token }: { token?: string }) {
               </div>
             </form>
           ) : (
-            <form onSubmit={handleAnonymousOtpVerification} className="border border-stone-200 bg-white p-6 md:p-8">
+            <form onSubmit={handleAnonymousOtpVerification} className="gift-entry">
               <div className="grid gap-2">
-                <Label htmlFor="gift-otp" className="text-sm text-stone-900/65">
+                <Label htmlFor="gift-otp" className="sr-only">
                   {t('anonymous.otp')}
                 </Label>
-                <p className="text-sm leading-relaxed text-stone-900/45">
+                <p className="text-sm leading-relaxed text-[#0d2636]/65">
                   {t('anonymous.sentTo', { email: anonymousOtpRequest?.purchaserEmail || anonymousDetails.email })}
                 </p>
                 <Input
@@ -421,14 +420,14 @@ export function GiftStartClient({ token }: { token?: string }) {
                     setAnonymousOtp(event.target.value)
                     setAnonymousError(null)
                   }}
-                  className="mt-2 h-12 rounded-none text-lg tracking-[0.3em]"
+                  className="mt-2 h-12 rounded-xl text-lg tracking-[0.3em]"
                   maxLength={8}
                   required
                 />
               </div>
 
               {anonymousError && (
-                <Alert variant="destructive" className="mt-5 rounded-none">
+                <Alert variant="destructive" className="mt-5 rounded-xl">
                   <AlertTitle>{t('anonymous.codeNotAccepted')}</AlertTitle>
                   <AlertDescription>{anonymousError}</AlertDescription>
                 </Alert>
@@ -450,7 +449,7 @@ export function GiftStartClient({ token }: { token?: string }) {
                 <button
                   type="submit"
                   disabled={anonymousLoading || !anonymousOtp.trim()}
-                  className="inline-flex items-center gap-2 bg-stone-900 px-6 py-3 text-sm text-stone-50 hover:bg-[#7D30E0] disabled:opacity-40 motion-safe:transition motion-reduce:transition-none"
+                  className="inline-flex items-center gap-2 bg-[#0d2636] px-6 py-3 text-sm text-stone-50 hover:bg-[#bc361b] disabled:opacity-40 motion-safe:transition motion-reduce:transition-none"
                 >
                   {anonymousLoading
                     ? <><Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />{t('anonymous.verifying')}</>
@@ -460,7 +459,7 @@ export function GiftStartClient({ token }: { token?: string }) {
               </div>
             </form>
           )}
-        </div>
+        </section>
       </main>
     )
   }
@@ -468,15 +467,15 @@ export function GiftStartClient({ token }: { token?: string }) {
   if (loadState === 'error') {
     const isSessionUsed = loadError?.toLowerCase().includes('already been used')
     return (
-      <main className="grid min-h-[100svh] place-items-center bg-stone-50 px-4">
-        <div className="w-full max-w-md border border-stone-200 p-8">
-          <Gift className="h-7 w-7 text-[#7D30E0]/60" />
-          <h1 className="mt-6 text-2xl font-light text-stone-900">
-            {isSessionUsed ? 'Checkout already started' : t('unavailable')}
+      <main className="gift-status grid place-items-center px-4">
+        <div className="gift-result">
+          <Gift className="h-7 w-7 text-[#bc361b]/60" />
+          <h1 className="mt-6 text-2xl font-light text-[#0d2636]">
+            {isSessionUsed ? t('scope.started') : t('unavailable')}
           </h1>
-          <p className="mt-3 leading-relaxed text-stone-900/60">
+          <p className="mt-3 leading-relaxed text-[#0d2636]/60">
             {isSessionUsed
-              ? 'Your payment session is already in progress. Return to complete it, or start a new gift order.'
+              ? t('scope.sessionBody')
               : loadError}
           </p>
           {isSessionUsed ? (
@@ -484,9 +483,9 @@ export function GiftStartClient({ token }: { token?: string }) {
               {pendingCheckoutUrl && (
                 <a
                   href={pendingCheckoutUrl}
-                  className="inline-flex min-h-[44px] items-center justify-center bg-[#7D30E0] px-6 text-sm text-stone-50 hover:bg-[#7D30E0]/80 motion-safe:transition"
+                  className="inline-flex min-h-[44px] items-center justify-center bg-[#bc361b] px-6 text-sm text-stone-50 hover:bg-[#bc361b]/80 motion-safe:transition"
                 >
-                  Return to payment
+                  {t('scope.returnToPayment')}
                 </a>
               )}
               <button
@@ -500,14 +499,14 @@ export function GiftStartClient({ token }: { token?: string }) {
                 }}
                 className="inline-flex min-h-[44px] items-center justify-center border border-stone-200 px-6 text-sm hover:border-stone-400 motion-safe:transition"
               >
-                Start over
+                {t('scope.restart')}
               </button>
-              <Link href="/" className="text-sm text-stone-900/40 hover:text-stone-900/60 motion-safe:transition">
+              <Link href="/" className="text-sm text-[#0d2636]/65 hover:text-[#0d2636]/60 motion-safe:transition">
                 ← {common('backToStreams')}
               </Link>
             </div>
           ) : (
-            <Link href="/" className="mt-8 inline-block text-sm text-[#7D30E0] hover:underline">
+            <Link href="/" className="mt-8 inline-block text-sm text-[#bc361b] hover:underline">
               ← {common('backToStreams')}
             </Link>
           )}
@@ -519,59 +518,44 @@ export function GiftStartClient({ token }: { token?: string }) {
   // ── Main wizard ───────────────────────────────────────────────────
 
   return (
-    <main className="min-h-[100svh] bg-stone-50 text-stone-900">
+    <main className="gift-flow">
+      <div className="gift-progress">
+        <ol className="flex items-center gap-1.5" aria-label={t('progress')}>
+          {STEPS.map(([n, label], i) => {
+            const done = step > n
+            const active = step === n
+            return (
+              <li key={n} className="flex items-center gap-1.5">
+                {i > 0 && <span className="h-px w-5 bg-stone-300" aria-hidden="true" />}
+                <span
+                  className={`grid h-6 w-6 place-items-center text-xs ${
+                    done
+                      ? 'bg-[#bc361b] text-stone-50'
+                      : active
+                      ? 'bg-[#0d2636] text-stone-50'
+                      : 'border border-stone-300 text-stone-400'
+                  }`}
+                  aria-current={active ? 'step' : undefined}
+                >
+                  {done ? <Check className="h-3 w-3" aria-hidden="true" /> : n}
+                </span>
+                <span className={`hidden text-xs sm:inline ${active ? 'text-[#0d2636]' : 'text-[#0d2636]/65'}`}>
+                  {t(label)}
+                </span>
+              </li>
+            )
+          })}
+        </ol>
+      </div>
 
-      {/* Header */}
-      <header className="border-b border-stone-200 bg-stone-50">
-        <div className="mx-auto flex max-w-2xl items-center justify-between px-4 py-4 md:px-8">
-          <Link href="/" className="inline-flex min-h-[44px] items-center" aria-label={common('streamsHome')}>
-            <Image
-              src="/streams-of-joy-logo.svg"
-              alt="Streams of Joy"
-              width={40}
-              height={40}
-              className="h-10 w-10"
-            />
-          </Link>
-
-          {/* Step indicator */}
-          <ol className="flex items-center gap-1.5" aria-label={t('progress')}>
-            {STEPS.map(([n, label], i) => {
-              const done = step > n
-              const active = step === n
-              return (
-                <li key={n} className="flex items-center gap-1.5">
-                  {i > 0 && <span className="h-px w-5 bg-stone-300" aria-hidden="true" />}
-                  <span
-                    className={`grid h-6 w-6 place-items-center text-xs ${
-                      done
-                        ? 'bg-[#7D30E0] text-stone-50'
-                        : active
-                        ? 'bg-stone-900 text-stone-50'
-                        : 'border border-stone-300 text-stone-400'
-                    }`}
-                    aria-current={active ? 'step' : undefined}
-                  >
-                    {done ? <Check className="h-3 w-3" aria-hidden="true" /> : n}
-                  </span>
-                  <span className={`hidden text-xs sm:inline ${active ? 'text-stone-900' : 'text-stone-900/35'}`}>
-                    {t(label)}
-                  </span>
-                </li>
-              )
-            })}
-          </ol>
-        </div>
-      </header>
-
-      <div className="mx-auto max-w-2xl px-4 py-10 md:px-8 md:py-14">
+      <div className="gift-steps mx-auto max-w-3xl px-4 py-10 md:px-8 md:py-14">
 
         {/* Purchaser context strip */}
         {handoff && (
           <div className="mb-8 border-b border-stone-200 pb-5">
-            <p className="text-xs uppercase tracking-wide text-stone-900/35">{t('purchasingAs')}</p>
-            <p className="mt-1 text-sm text-stone-900/65">
-              <span className="font-medium text-stone-900">
+            <p className="text-xs uppercase tracking-wide text-[#0d2636]/65">{t('purchasingAs')}</p>
+            <p className="mt-1 text-sm text-[#0d2636]/65">
+              <span className="font-medium text-[#0d2636]">
                 {handoff.purchaserName || t('you')}
               </span>
               {' · '}
@@ -588,22 +572,22 @@ export function GiftStartClient({ token }: { token?: string }) {
             <h1 id="step1-heading" className="text-3xl font-light tracking-tight md:text-4xl">
               {t('plan.title')}
             </h1>
-            <p className="mt-2 text-stone-900/50">{t('plan.body')}</p>
+            <p className="mt-2 text-[#0d2636]/70">{t('plan.body')}</p>
 
             {/* Redemption scope */}
             {availableRedemptionScopes.length >= 2 && (
               <fieldset className="mt-8" disabled={plansLoading}>
-                <legend className="text-xs uppercase tracking-widest text-stone-900/40">Gift scope</legend>
+                <legend className="text-xs uppercase tracking-widest text-[#0d2636]/65">{t('scope.region')}</legend>
                 <div className="mt-3 grid gap-2 sm:grid-cols-2">
                   {availableRedemptionScopes.map((option) => {
                     const active = redemptionScope === option.scope
                     const countryCode = option.allowedCountries[0] ?? handoff?.purchaserCountry ?? ''
                     const countryLabel = countryCode
-                      ? (() => { try { return new Intl.DisplayNames(['en'], { type: 'region' }).of(countryCode) ?? countryCode } catch { return countryCode } })()
+                      ? (() => { try { return new Intl.DisplayNames([locale], { type: 'region' }).of(countryCode) ?? countryCode } catch { return countryCode } })()
                       : ''
                     const description = option.scope === 'LOCAL'
-                      ? `Since you're in ${countryLabel}, gifts in this scope are only redeemable by recipients in ${countryLabel}.`
-                      : 'These gifts are redeemable by anyone, in any country around the world.'
+                      ? t('scope.localNote', { country: countryLabel })
+                      : t('scope.globalNote')
                     return (
                       <button
                         key={option.scope}
@@ -622,25 +606,25 @@ export function GiftStartClient({ token }: { token?: string }) {
                         }}
                         aria-pressed={active}
                         className={`flex gap-3 border bg-white p-4 text-left motion-safe:transition disabled:opacity-60 ${
-                          active ? 'border-[#7D30E0]/50 bg-[#7D30E0]/[0.03]' : 'border-stone-200 hover:border-stone-300'
+                          active ? 'border-[#bc361b]/50 bg-[#bc361b]/[0.03]' : 'border-stone-200 hover:border-stone-300'
                         }`}
                       >
                         <span
                           className={`mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full border-2 motion-safe:transition ${
-                            active ? 'border-[#7D30E0]' : 'border-stone-300'
+                            active ? 'border-[#bc361b]' : 'border-stone-300'
                           }`}
                           aria-hidden="true"
                         >
-                          {active && <span className="h-1.5 w-1.5 rounded-full bg-[#7D30E0]" />}
+                          {active && <span className="h-1.5 w-1.5 rounded-full bg-[#bc361b]" />}
                         </span>
                         <div>
-                          <p className="flex items-center gap-1.5 text-sm font-medium text-stone-900">
+                          <p className="flex items-center gap-1.5 text-sm font-medium text-[#0d2636]">
                             {option.scope === 'LOCAL'
-                              ? <><MapPin className="h-3.5 w-3.5 text-stone-400" aria-hidden="true" />Local</>
-                              : <><Globe2 className="h-3.5 w-3.5 text-stone-400" aria-hidden="true" />Global</>
+                              ? <><MapPin className="h-3.5 w-3.5 text-stone-400" aria-hidden="true" />{t('scope.local')}</>
+                              : <><Globe2 className="h-3.5 w-3.5 text-stone-400" aria-hidden="true" />{t('scope.global')}</>
                             }
                           </p>
-                          <p className="mt-1 text-xs leading-relaxed text-stone-900/50">{description}</p>
+                          <p className="mt-1 text-xs leading-relaxed text-[#0d2636]/70">{description}</p>
                         </div>
                       </button>
                     )
@@ -661,28 +645,28 @@ export function GiftStartClient({ token }: { token?: string }) {
                     aria-pressed={selected}
                     className={`relative border p-6 text-left motion-safe:transition disabled:opacity-60 ${
                       selected
-                        ? 'border-[#7D30E0] bg-[#7D30E0]/5'
+                        ? 'border-[#bc361b] bg-[#bc361b]/5'
                         : 'border-stone-200 bg-white hover:border-stone-400'
                     }`}
                   >
                     {selected && (
-                      <span className="absolute right-4 top-4 grid h-5 w-5 place-items-center bg-[#7D30E0]">
+                      <span className="absolute right-4 top-4 grid h-5 w-5 place-items-center bg-[#bc361b]">
                         <Check className="h-3 w-3 text-stone-50" aria-hidden="true" />
                       </span>
                     )}
                     {plan.discountPercentage ? (
-                      <span className="mb-3 inline-block bg-[#7D30E0]/10 px-2 py-0.5 text-xs text-[#7D30E0]">
+                      <span className="mb-3 inline-block bg-[#bc361b]/10 px-2 py-0.5 text-xs text-[#bc361b]">
                         {t('plan.save', { percent: plan.discountPercentage })}
                       </span>
                     ) : null}
-                    <p className="text-xs uppercase tracking-wide text-stone-900/40">{plan.cycle}</p>
+                    <p className="text-xs uppercase tracking-wide text-[#0d2636]/65">{plan.cycle}</p>
                     <p className="mt-1 text-lg font-normal">{plan.name}</p>
                     <p className="mt-3 text-2xl font-light tabular-nums">
                       {formatMoney(plan.unitAmount, plan.currency)}
-                      <span className="ml-1 text-sm font-normal text-stone-900/40">{t('plan.perGift')}</span>
+                      <span className="ml-1 text-sm font-normal text-[#0d2636]/65">{t('plan.perGift')}</span>
                     </p>
                     {(plan.description || plan.cycleDescription) && (
-                      <p className="mt-3 text-sm leading-relaxed text-stone-900/50">
+                      <p className="mt-3 text-sm leading-relaxed text-[#0d2636]/70">
                         {plan.description || plan.cycleDescription}
                       </p>
                     )}
@@ -696,7 +680,7 @@ export function GiftStartClient({ token }: { token?: string }) {
                 type="button"
                 onClick={() => setStep(2)}
                 disabled={!selectedPlan || plansLoading}
-                className="inline-flex items-center gap-2 bg-stone-900 px-6 py-3 text-sm text-stone-50 hover:bg-[#7D30E0] disabled:opacity-40 motion-safe:transition motion-reduce:transition-none"
+                className="inline-flex items-center gap-2 bg-[#0d2636] px-6 py-3 text-sm text-stone-50 hover:bg-[#bc361b] disabled:opacity-40 motion-safe:transition motion-reduce:transition-none"
               >
                 {plansLoading
                   ? <><Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />{t('loading')}</>
@@ -713,7 +697,7 @@ export function GiftStartClient({ token }: { token?: string }) {
             <h1 id="step2-heading" className="text-3xl font-light tracking-tight md:text-4xl">
               {t('details.title')}
             </h1>
-            <p className="mt-2 text-stone-900/50">{t('details.body')}</p>
+            <p className="mt-2 text-[#0d2636]/70">{t('details.body')}</p>
 
             {/* Delivery method choice */}
             <div className="mt-8 grid gap-3 sm:grid-cols-2">
@@ -723,16 +707,16 @@ export function GiftStartClient({ token }: { token?: string }) {
                 aria-pressed={purchaseType === 'TARGETED'}
                 className={`border p-5 text-left motion-safe:transition ${
                   purchaseType === 'TARGETED'
-                    ? 'border-[#7D30E0] bg-[#7D30E0]/5'
+                    ? 'border-[#bc361b] bg-[#bc361b]/5'
                     : 'border-stone-200 bg-white hover:border-stone-400'
                 }`}
               >
                 <Mail
-                  className={`h-5 w-5 ${purchaseType === 'TARGETED' ? 'text-[#7D30E0]' : 'text-stone-400'}`}
+                  className={`h-5 w-5 ${purchaseType === 'TARGETED' ? 'text-[#bc361b]' : 'text-stone-400'}`}
                   aria-hidden="true"
                 />
                 <p className="mt-3 font-normal">{t('details.targetedTitle')}</p>
-                <p className="mt-1 text-sm leading-relaxed text-stone-900/50">
+                <p className="mt-1 text-sm leading-relaxed text-[#0d2636]/70">
                   {t('details.targetedBody')}
                 </p>
               </button>
@@ -742,16 +726,16 @@ export function GiftStartClient({ token }: { token?: string }) {
                 aria-pressed={purchaseType === 'BATCH'}
                 className={`border p-5 text-left motion-safe:transition ${
                   purchaseType === 'BATCH'
-                    ? 'border-[#7D30E0] bg-[#7D30E0]/5'
+                    ? 'border-[#bc361b] bg-[#bc361b]/5'
                     : 'border-stone-200 bg-white hover:border-stone-400'
                 }`}
               >
                 <Users
-                  className={`h-5 w-5 ${purchaseType === 'BATCH' ? 'text-[#7D30E0]' : 'text-stone-400'}`}
+                  className={`h-5 w-5 ${purchaseType === 'BATCH' ? 'text-[#bc361b]' : 'text-stone-400'}`}
                   aria-hidden="true"
                 />
                 <p className="mt-3 font-normal">{t('details.batchTitle')}</p>
-                <p className="mt-1 text-sm leading-relaxed text-stone-900/50">
+                <p className="mt-1 text-sm leading-relaxed text-[#0d2636]/70">
                   {t('details.batchBody')}
                 </p>
               </button>
@@ -762,7 +746,7 @@ export function GiftStartClient({ token }: { token?: string }) {
               {purchaseType === 'TARGETED' ? (
                 <div className="grid gap-2">
                   <div className="flex items-center gap-1.5">
-                    <Label htmlFor="recipients" className="text-sm text-stone-900/65">
+                    <Label htmlFor="recipients" className="text-sm text-[#0d2636]/65">
                       {t('details.recipients')}
                     </Label>
                     <span title="One email per line, or comma-separated. Each recipient gets their own code emailed directly to them." className="cursor-default">
@@ -771,57 +755,65 @@ export function GiftStartClient({ token }: { token?: string }) {
                   </div>
                   <Textarea
                     id="recipients"
+                    onBlur={() => setStep2Touched(true)}
+                    aria-invalid={Boolean(recipientsError)}
+                    aria-describedby={recipientsError ? "recipients-error" : undefined}
                     value={recipientEmails}
                     onChange={(e) => { setRecipientEmails(e.target.value); setQuote(null) }}
                     rows={4}
                     placeholder="jane@example.com, john@example.com"
                   />
+                  {recipientsError && <p className="text-sm text-red-700" id="recipients-error">{recipientsError}</p>}
                 </div>
               ) : (
                 <div className="grid gap-x-4 gap-y-2 sm:grid-cols-2">
-                  <div className="flex items-center gap-1.5">
-                    <Label htmlFor="quantity" className="text-sm text-stone-900/65">
-                      {t('details.quantity')}
-                    </Label>
-                    <span title={`How many codes to generate. Minimum ${batchPricingRules.minimumSeats}. Each code unlocks one gift subscription and can be shared however you like.`} className="cursor-default">
-                      <Info className="h-3.5 w-3.5 text-stone-400" aria-hidden="true" />
-                    </span>
+                  <div className="grid gap-2">
+                    <div className="flex items-center gap-1.5">
+                      <Label htmlFor="quantity" className="text-sm text-[#0d2636]/65">
+                        {t('details.quantity')}
+                      </Label>
+                      <span title={`How many codes to generate. Minimum ${batchPricingRules.minimumSeats}. Each code unlocks one gift subscription and can be shared however you like.`} className="cursor-default">
+                        <Info className="h-3.5 w-3.5 text-stone-400" aria-hidden="true" />
+                      </span>
+                    </div>
+                    <Input
+                      id="quantity"
+                      type="text"
+                      inputMode="numeric"
+                      pattern="[0-9]*"
+                      value={quantity}
+                      onChange={(e) => { const n = parseInt(e.target.value.replace(/\D/g, ''), 10); setQuantity(n > 0 ? n : 1); setQuote(null) }}
+                      placeholder={String(batchPricingRules.minimumSeats)}
+                    />
                   </div>
-                  <div className="flex items-center gap-1.5">
-                    <Label htmlFor="prefix" className="text-sm text-stone-900/65">
-                      {t('details.prefix')}{' '}
-                      <span className="text-stone-900/30">{t('optional')}</span>
-                    </Label>
-                    <span title="A word prepended to every code in this batch — e.g. CHURCH-ABC123. Useful for tracking which campaign a code came from." className="cursor-default">
-                      <Info className="h-3.5 w-3.5 text-stone-400" aria-hidden="true" />
-                    </span>
+                  <div className="grid gap-2">
+                    <div className="flex items-center gap-1.5">
+                      <Label htmlFor="prefix" className="text-sm text-[#0d2636]/65">
+                        {t('details.prefix')}{' '}
+                        <span className="text-[#0d2636]/60">{t('optional')}</span>
+                      </Label>
+                      <span title="A word prepended to every code in this batch — e.g. CHURCH-ABC123. Useful for tracking which campaign a code came from." className="cursor-default">
+                        <Info className="h-3.5 w-3.5 text-stone-400" aria-hidden="true" />
+                      </span>
+                    </div>
+                    <Input
+                      id="prefix"
+                      value={codePrefix}
+                      onChange={(e) => setCodePrefix(e.target.value.toUpperCase())}
+                      placeholder="JOY"
+                    />
                   </div>
-                  <Input
-                    id="quantity"
-                    type="text"
-                    inputMode="numeric"
-                    pattern="[0-9]*"
-                    value={quantity}
-                    onChange={(e) => { const n = parseInt(e.target.value.replace(/\D/g, ''), 10); setQuantity(n > 0 ? n : 1); setQuote(null) }}
-                    placeholder={String(batchPricingRules.minimumSeats)}
-                  />
-                  <Input
-                    id="prefix"
-                    value={codePrefix}
-                    onChange={(e) => setCodePrefix(e.target.value.toUpperCase())}
-                    placeholder="Customize gift codes..."
-                  />
                   {quantity < batchPricingRules.minimumSeats && (
-                    <p className="col-span-2 text-xs text-red-600">{batchPricingRules.minimumSeatsText}</p>
+                    <p className="sm:col-span-2 text-xs text-red-600">{batchPricingRules.minimumSeatsText}</p>
                   )}
                 </div>
               )}
 
               <div className="mt-5 border-t border-stone-100 pt-5">
                 <div className="flex items-center gap-1.5">
-                  <Label htmlFor="note" className="text-sm text-stone-900/65">
+                  <Label htmlFor="note" className="text-sm text-[#0d2636]/65">
                     {t('details.note')}{' '}
-                    <span className="text-stone-900/30">{t('optional')}</span>
+                    <span className="text-[#0d2636]/60">{t('optional')}</span>
                   </Label>
                   <span title="Shown in the gift email and on the claim page. Keep it short — a sentence or two." className="cursor-default">
                     <Info className="h-3.5 w-3.5 text-stone-400" aria-hidden="true" />
@@ -832,7 +824,7 @@ export function GiftStartClient({ token }: { token?: string }) {
                   value={note}
                   onChange={(e) => setNote(e.target.value)}
                   rows={2}
-                  placeholder="A short message for your recipients…"
+                  placeholder={t('scope.note')}
                   className="mt-2"
                 />
               </div>
@@ -841,14 +833,14 @@ export function GiftStartClient({ token }: { token?: string }) {
             {/* Live estimate */}
             {selectedPlan && (purchaseType === 'TARGETED' ? recipientCount > 0 : quantity >= batchPricingRules.minimumSeats) && (
               <div className="mt-4 flex items-baseline justify-between border border-stone-200 bg-white px-5 py-4">
-                <p className="text-sm text-stone-900/50">
+                <p className="text-sm text-[#0d2636]/70">
                   {purchaseType === 'TARGETED'
                     ? t('details.recipientCount', { count: recipientCount })
-                    : `${quantity} codes`}
+                    : t('review.codeCount', {count: quantity, prefix: ''})}
                   {' × '}
                   {formatMoney(selectedPlan.unitAmount, selectedPlan.currency)}
                   {purchaseType === 'BATCH' && quantity >= batchPricingRules.discountThreshold && (
-                    <span className="ml-2 text-[#7D30E0]">· {batchPricingRules.discountPercentage}% off</span>
+                    <span className="ml-2 text-[#bc361b]">· {batchPricingRules.discountPercentage}%</span>
                   )}
                 </p>
                 <p className="text-xl font-light tabular-nums">
@@ -886,7 +878,7 @@ export function GiftStartClient({ token }: { token?: string }) {
                 type="button"
                 onClick={advanceToReview}
                 disabled={quoting || !step2Valid}
-                className="inline-flex items-center gap-2 bg-stone-900 px-6 py-3 text-sm text-stone-50 hover:bg-[#7D30E0] disabled:opacity-40 motion-safe:transition motion-reduce:transition-none"
+                className="inline-flex items-center gap-2 bg-[#0d2636] px-6 py-3 text-sm text-stone-50 hover:bg-[#bc361b] disabled:opacity-40 motion-safe:transition motion-reduce:transition-none"
               >
                 {quoting
                   ? <><Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />{t('details.calculating')}</>
@@ -903,14 +895,14 @@ export function GiftStartClient({ token }: { token?: string }) {
             <h1 id="step3-heading" className="text-3xl font-light tracking-tight md:text-4xl">
               {t('review.title')}
             </h1>
-            <p className="mt-2 text-stone-900/50">
+            <p className="mt-2 text-[#0d2636]/70">
               {t('review.body')}
             </p>
 
             <div className="mt-8 divide-y divide-stone-100 border border-stone-200 bg-white">
               <Row label={t('review.plan')}>
                 <p className="font-normal">{selectedPlan.name}</p>
-                <p className="text-sm text-stone-900/50">
+                <p className="text-sm text-[#0d2636]/70">
                   {selectedPlan.cycle} · {t('review.perGiftAmount', { amount: formatMoney(selectedPlan.unitAmount, selectedPlan.currency) })}
                 </p>
               </Row>
@@ -918,37 +910,37 @@ export function GiftStartClient({ token }: { token?: string }) {
                 <p className="font-normal">
                   {purchaseType === 'TARGETED' ? t('review.targetedDelivery') : t('review.batchDelivery')}
                 </p>
-                <p className="text-sm text-stone-900/50">
+                <p className="text-sm text-[#0d2636]/70">
                   {purchaseType === 'TARGETED'
                     ? t('details.recipientCount', { count: recipientCount })
                     : t('review.codeCount', { count: quantity, prefix: codePrefix ? ` · ${t('review.prefix', { prefix: codePrefix })}` : '' })}
                 </p>
               </Row>
-              <Row label="Region">
+              <Row label={t('scope.region')}>
                 <p className="font-normal">
-                  {quote.scopeDescription ?? (redemptionScope === 'GLOBAL' ? 'Global gift, redeemable anywhere' : 'Local gift')}
+                  {quote.scopeDescription ?? (redemptionScope === 'GLOBAL' ? t('scope.global') : t('scope.local'))}
                 </p>
                 {quote.allowedCountries && quote.allowedCountries.length > 0 && (
-                  <p className="text-sm text-stone-900/50">Redeemable in {quote.allowedCountries.join(', ')}</p>
+                  <p className="text-sm text-[#0d2636]/70">{t('scope.validIn', { countries: quote.allowedCountries.join(', ') })}</p>
                 )}
               </Row>
               {note && (
                 <Row label={t('review.note')}>
-                  <p className="text-sm italic text-stone-900/65">"{note}"</p>
+                  <p className="text-sm italic text-[#0d2636]/65">"{note}"</p>
                 </Row>
               )}
               {quote.discountPercentage > 0 && quote.subtotalAmount != null && (
                 <>
-                  <Row label="Subtotal">
+                  <Row label={t('scope.subtotal')}>
                     <p className="tabular-nums">{formatMoney(quote.subtotalAmount, quote.currency)}</p>
-                    <p className="text-sm text-stone-900/40 tabular-nums">
+                    <p className="text-sm text-[#0d2636]/65 tabular-nums">
                       {quote.quantity} × {formatMoney(quote.unitAmount, quote.currency)}
                     </p>
                   </Row>
-                  <Row label="Discount">
+                  <Row label={t('scope.discount')}>
                     <p className="tabular-nums text-emerald-700">
                       −{formatMoney(quote.discountAmount, quote.currency)}{' '}
-                      <span className="text-sm">({quote.discountPercentage}% batch discount)</span>
+                      <span className="text-sm">({quote.discountPercentage}%)</span>
                     </p>
                   </Row>
                 </>
@@ -958,14 +950,14 @@ export function GiftStartClient({ token }: { token?: string }) {
                   {formatMoney(quote.totalAmount, quote.currency)}
                 </p>
                 {!quote.discountPercentage && (
-                  <p className="text-sm text-stone-900/40 tabular-nums">
+                  <p className="text-sm text-[#0d2636]/65 tabular-nums">
                     {quote.quantity} × {formatMoney(quote.unitAmount, quote.currency)}
                   </p>
                 )}
               </Row>
             </div>
 
-            <p className="mt-4 text-sm leading-relaxed text-stone-900/45">
+            <p className="mt-4 text-sm leading-relaxed text-[#0d2636]/65">
               {t('review.security')}
             </p>
 
@@ -989,7 +981,7 @@ export function GiftStartClient({ token }: { token?: string }) {
                 type="button"
                 onClick={handleCheckout}
                 disabled={checkingOut}
-                className="inline-flex items-center gap-2 bg-[#7D30E0] px-8 py-3 text-sm text-stone-50 hover:bg-[#7D30E0]/80 disabled:opacity-50 motion-safe:transition motion-reduce:transition-none"
+                className="inline-flex items-center gap-2 bg-[#bc361b] px-8 py-3 text-sm text-stone-50 hover:bg-[#bc361b]/80 disabled:opacity-50 motion-safe:transition motion-reduce:transition-none"
               >
                 {checkingOut
                   ? <><Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />{t('review.redirecting')}</>
@@ -1006,8 +998,8 @@ export function GiftStartClient({ token }: { token?: string }) {
 
 function Row({ label, children }: { label: string; children: React.ReactNode }) {
   return (
-    <div className="grid grid-cols-[7rem_1fr] gap-4 px-6 py-5">
-      <p className="pt-0.5 text-xs uppercase tracking-wide text-stone-900/35">{label}</p>
+    <div className="grid grid-cols-[minmax(0,7rem)_minmax(0,1fr)] gap-4 px-6 py-5">
+      <p className="pt-0.5 text-xs uppercase tracking-wide text-[#0d2636]/65">{label}</p>
       <div>{children}</div>
     </div>
   )

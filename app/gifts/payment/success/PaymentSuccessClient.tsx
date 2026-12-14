@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
-import Image from 'next/image'
 import { useTranslations } from 'next-intl'
 import { Check, Copy, Loader2 } from 'lucide-react'
 
@@ -76,30 +75,15 @@ export function PaymentSuccessClient({
   }
 
   return (
-    <main className="min-h-[100svh] bg-stone-50 text-stone-900">
+    <main className="gift-status">
 
-      {/* Header */}
-      <header className="border-b border-stone-200 bg-stone-50">
-        <div className="mx-auto max-w-2xl px-4 py-4 md:px-8">
-          <Link href="/" className="inline-flex min-h-[44px] items-center" aria-label={common('streamsHome')}>
-            <Image
-              src="/streams-of-joy-logo.svg"
-              alt="Streams of Joy"
-              width={40}
-              height={40}
-              className="h-10 w-10"
-            />
-          </Link>
-        </div>
-      </header>
-
-      <div className="mx-auto max-w-2xl px-4 py-10 md:px-8 md:py-16">
+      <div className="gift-result">
 
         {loading && (
-          <div className="border border-stone-200 bg-white p-8 md:p-10">
-            <Loader2 className="h-6 w-6 animate-spin text-stone-900/40" />
+          <div className="gift-confirmation">
+            <Loader2 className="h-6 w-6 animate-spin text-[#0d2636]/65" />
             <h1 className="mt-6 text-2xl font-light tracking-tight">{t('confirming')}</h1>
-            <p className="mt-2 text-stone-900/50">{t('confirmingBody')}</p>
+            <p className="mt-2 text-[#0d2636]/70">{t('confirmingBody')}</p>
           </div>
         )}
 
@@ -111,16 +95,16 @@ export function PaymentSuccessClient({
         )}
 
         {!loading && !error && order && (
-          <div className="border border-stone-200 bg-white p-8 md:p-10">
-            <div className="grid h-10 w-10 place-items-center bg-[#7D30E0]">
+          <div className="gift-confirmation">
+            <div className="grid h-10 w-10 place-items-center bg-[#bc361b]">
               <Check className="h-5 w-5 text-stone-50" aria-hidden="true" />
             </div>
 
-            <p className="mt-6 text-xs uppercase tracking-wide text-stone-900/35">{order.status}</p>
+            <p className="mt-6 text-xs uppercase tracking-wide text-[#0d2636]/65">{order.status}</p>
             <h1 className="mt-2 text-3xl font-light tracking-tight">
               {order.purchaseType === 'BATCH' ? t('codesReady') : t('emailsSent')}
             </h1>
-            <p className="mt-4 max-w-[60ch] leading-relaxed text-stone-900/60 text-pretty">
+            <p className="mt-4 max-w-[60ch] leading-relaxed text-[#0d2636]/60 text-pretty">
               {order.purchaseType === 'BATCH'
                 ? t('batchBody')
                 : t('targetedBody')}
@@ -128,9 +112,9 @@ export function PaymentSuccessClient({
 
             {absoluteBatchUrl && (
               <div className="mt-8 border border-stone-200 bg-stone-50 p-5">
-                <p className="text-xs uppercase tracking-wide text-stone-900/35">{t('shareLink')}</p>
+                <p className="text-xs uppercase tracking-wide text-[#0d2636]/65">{t('shareLink')}</p>
                 <div className="mt-3 flex items-center gap-3">
-                  <code className="min-w-0 flex-1 overflow-x-auto font-mono text-sm text-stone-900/70 tabular-nums">
+                  <code className="min-w-0 flex-1 overflow-x-auto font-mono text-sm text-[#0d2636]/70 tabular-nums">
                     {absoluteBatchUrl}
                   </code>
                   <button
@@ -140,8 +124,8 @@ export function PaymentSuccessClient({
                     aria-label={t('copyBatchLink')}
                   >
                     {copied
-                      ? <Check className="h-4 w-4 text-[#7D30E0]" aria-hidden="true" />
-                      : <Copy className="h-4 w-4 text-stone-900/50" aria-hidden="true" />
+                      ? <Check className="h-4 w-4 text-[#bc361b]" aria-hidden="true" />
+                      : <Copy className="h-4 w-4 text-[#0d2636]/70" aria-hidden="true" />
                     }
                   </button>
                 </div>

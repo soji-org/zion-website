@@ -76,16 +76,9 @@ export function RequestDeletionClient() {
   }
 
   return (
-    <main className="relative min-h-[100svh] bg-background text-foreground">
-      <div className="pointer-events-none absolute inset-0 opacity-80" aria-hidden>
-        <div
-          className="mx-auto mt-24 h-96 w-96 rounded-full blur-3xl animate-glow"
-          style={{ background: 'radial-gradient(60% 60% at 50% 50%, hsl(var(--primary) / 0.18), transparent)' }}
-        />
-      </div>
-
-      <div className="container mx-auto max-w-3xl px-4 py-20">
-        <div className="mb-8 rounded-2xl border border-border bg-card p-6 shadow-sm backdrop-blur supports-[backdrop-filter]:bg-card/85">
+    <main>
+      <div className="mx-auto max-w-3xl px-5 py-14">
+        <div className="mb-8">
           <p className="text-sm font-medium uppercase tracking-[0.25em] text-primary">{t('eyebrow')}</p>
           <h1 className="mt-4 font-display text-4xl tracking-tight text-foreground">{t('title')}</h1>
           <p className="mt-4 text-base leading-7 text-foreground/80">
@@ -96,7 +89,7 @@ export function RequestDeletionClient() {
           </p>
         </div>
 
-        <Card className="rounded-2xl border-border bg-card shadow-xl backdrop-blur supports-[backdrop-filter]:bg-card/90">
+        <Card className="rounded-2xl border-border bg-card shadow-sm">
           <CardHeader>
             <CardTitle className="text-3xl">{t('formTitle')}</CardTitle>
             <CardDescription>
@@ -141,7 +134,7 @@ export function RequestDeletionClient() {
               </div>
               {errors.consent && <p className="text-sm text-destructive">{errors.consent.message}</p>}
 
-              <div className="flex items-center gap-3">
+              <div className="flex flex-wrap items-center gap-3">
                 <Button disabled={submitting} className="h-11 px-6" type="submit">
                   {submitting ? t('submitting') : t('submit')}
                 </Button>

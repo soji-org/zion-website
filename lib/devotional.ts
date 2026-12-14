@@ -1,11 +1,6 @@
 const API_BASE = 'https://api.streamsofjoy.app'
 
-/** Fallback keeps working if the store links are not configured per-environment. */
-export const appLinks = {
-  ios: process.env.NEXT_PUBLIC_IOS_APP_URL || 'https://onelink.to/sojiapp',
-  android: process.env.NEXT_PUBLIC_ANDROID_APP_URL || 'https://onelink.to/sojiapp',
-  generic: process.env.NEXT_PUBLIC_APP_LINK || 'https://onelink.to/sojiapp',
-}
+export const appDownloadUrl = process.env.NEXT_PUBLIC_APP_LINK || 'https://onelink.to/sojiapp'
 
 export type MemoryVerse = { content: string; passage: string }
 
@@ -40,8 +35,14 @@ async function fetchSummary(path: string): Promise<Devotional | null> {
   }
 }
 
-export function fetchTodayDevotional() {
-  return fetchSummary('/devotional/today/summary')
+export async function fetchTodayDevotional() {
+  const summary = await fetchSummary('/devotional/today/summary')
+  if (summary && isToday(summary.date)) return summary
+  // A cached /today response can cross midnight. Check the public dated
+  // endpoint before showing the unavailable state, never yesterday's text.
+  const today = toDateParam(new Date())
+  const dated = await fetchDevotionalByDate(today)
+  return dated && toDateParam(dated.date) === today ? dated : null
 }
 
 export function fetchDevotionalByDate(date: string) {
